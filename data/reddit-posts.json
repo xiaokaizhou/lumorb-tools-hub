@@ -1,0 +1,278 @@
+[
+ {
+  "slug": "ats-jobs-scraper-greenhouse-lever-ashby",
+  "title": "Greenhouse, Lever and Ashby job scraper, $0.65 per 1,000 jobs",
+  "body": "I read the public Greenhouse, Ashby and Lever career APIs and return one row per opening, straight from the employer's own board. Each row carries ats, company, jobId, title, department, employmentType, location, isRemote, applyUrl and publishedAt, and applyUrl points at the employer's own form.\n\nBoard selection is per company slug: greenhouseCompanies, ashbyCompanies, leverCompanies. With no lists at all the run falls back to Stripe and Anthropic on Greenhouse and OpenAI and Linear on Ashby. keyword is a case-insensitive substring match against title, department or location, remoteOnly keeps roles flagged remote or with remote in the location string, and maxJobsPerCompany caps each board between 1 and 2,000 rows with a default of 20.\n\nOne caveat worth knowing: employmentType always reads FullTime on Greenhouse rows because that board's public API does not publish one, while Ashby and Lever report the employer's own commitment. No API key, no login, no browser session. If one board slug errors, that board contributes no rows and the others still finish.\n\nPricing: from $0.65 per 1,000 jobs, $0.90 on the Free plan, $0 start fee, charged per event. The $0.65 from-price is below the $1.43 median of the 18 comparable tools in the Apify Store that publish prices. Store: https://apify.com/mr.xiao/ats-jobs-scraper-greenhouse-lever-ashby",
+  "price_line": "from $0.65 per 1,000 jobs, $0.90 on the Free plan, $0 start fee, charged per event. The $0.65 from-price is below the $1.43 median of the 18 comparable tools in the Apify Store that publish prices.",
+  "subreddit_suggestions": [
+   "r/dataengineering",
+   "r/hiring",
+   "r/startups"
+  ],
+  "facts_used": [
+   "Reads the public Greenhouse, Ashby and Lever career APIs; no API key, login or browser session",
+   "Pushed row fields: ats, company, jobId, title, department, employmentType, location, isRemote, applyUrl, publishedAt",
+   "Inputs: greenhouseCompanies, ashbyCompanies, leverCompanies, keyword, remoteOnly, maxJobsPerCompany (1-2000, default 20)",
+   "keyword is a case-insensitive substring match on title, department or location",
+   "Greenhouse employmentType is always FullTime because that board's public API publishes none",
+   "With no board lists the run falls back to Stripe and Anthropic on Greenhouse, OpenAI and Linear on Ashby"
+  ]
+ },
+ {
+  "slug": "bulk-email-verifier-mx-spf-dmarc",
+  "title": "Email verifier with MX, SPF and DMARC checks, $0.35 per 1,000 emails",
+  "body": "This checks a list of addresses before you send. Every row carries the address, a status of VALID, RISKY, INVALID or DISPOSABLE, the reason behind it, and a deliverabilityScore from 0 to 100 computed from the checks.\n\nBehind the score are live DNS-over-HTTPS lookups: hasMx, primaryMx, hasSpf and dmarcPolicy (reject, quarantine, none, none_found). The row also reports mailProvider, the hygiene flags isDisposable, isRoleAccount and isFreeProvider, and suggestedFix for typos such as gmial.com. The disposable list is a fixed built-in set of 34 known burner domains, and role-mailbox detection matches 22 common prefixes such as info@ and noreply@.\n\nemails takes up to 50,000 addresses per run with duplicates dropped first. enableSmtpProbe is off by default; when it is on the actor attempts a direct SMTP RCPT check on port 25 against the domain's primary MX host and falls back to DNS-based scoring when port 25 is not reachable. Nothing is delivered and no mailbox is contacted.\n\nPricing: from $0.35 per 1,000 emails, $0.49 on the Free plan, $0 start fee, charged per event. The $0.35 from-price is below the $0.70 median of the 19 comparable tools in the Apify Store that publish prices. Store: https://apify.com/mr.xiao/bulk-email-verifier-mx-spf-dmarc",
+  "price_line": "from $0.35 per 1,000 emails, $0.49 on the Free plan, $0 start fee, charged per event. The $0.35 from-price is below the $0.70 median of the 19 comparable tools in the Apify Store that publish prices.",
+  "subreddit_suggestions": [
+   "r/coldemail",
+   "r/EmailMarketing",
+   "r/leadgeneration"
+  ],
+  "facts_used": [
+   "Status values VALID, RISKY, INVALID, DISPOSABLE with a reason on every row",
+   "DNS fields hasMx, primaryMx, hasSpf, dmarcPolicy; plus mailProvider and flags isDisposable, isRoleAccount, isFreeProvider",
+   "deliverabilityScore is an integer 0-100 computed from the checks",
+   "emails accepts up to 50,000 addresses per run with duplicates removed",
+   "enableSmtpProbe off by default; direct SMTP RCPT check on port 25 against the primary MX host",
+   "Fixed built-in list of 34 disposable domains and 22 role-mailbox prefixes"
+  ]
+ },
+ {
+  "slug": "domain-dns-spf-dmarc-ssl-security-auditor",
+  "title": "Domain DNS, SPF, DMARC and header auditor, $0.32 per 1,000 domains",
+  "body": "The auditor reads live DNS and live HTTP for a list of domains and returns one row per domain. Each row gets a securityScore from 0 to 100 and a grade of A, B, C or D, plus hasMx, mxRecords, hasSpf, spfRecord, dmarcPolicy, dmarcRecord, hasCaa, nsRecords, hasHsts, hasCsp and httpsReachable.\n\nThe score is built from seven signals: SPF is worth 20 points, DMARC policy 25 for reject and 18 for quarantine or 8 for a record without a policy tag, CAA 10, HTTPS reachability 15, HSTS 10, CSP 10 and X-Frame-Options 10. Grades map from the total: A at 85+, B at 70, C at 50, D below 50. A domain that does not answer over HTTPS still returns a row with httpsReachable false.\n\ndomains accepts names or URLs, up to 5,000 per run. It reads what the domain publishes today, so it is a configuration check, not a penetration test, and does not test whether the mail server accepts mail. The X-Frame-Options result counts toward the score but is not returned as its own field.\n\nPricing: from $0.32 per 1,000 domains, $0.45 on the Free plan, $0 start fee, charged per event. The $0.32 from-price is below the $1.30 median of the 6 comparable tools in the Apify Store that publish prices, and it is the lowest price among them. Store: https://apify.com/mr.xiao/domain-dns-spf-dmarc-ssl-security-auditor",
+  "price_line": "from $0.32 per 1,000 domains, $0.45 on the Free plan, $0 start fee, charged per event. The $0.32 from-price is below the $1.30 median of the 6 comparable tools in the Apify Store that publish prices, and it is the lowest price among them.",
+  "subreddit_suggestions": [
+   "r/sysadmin",
+   "r/netsec",
+   "r/infosec"
+  ],
+  "facts_used": [
+   "Pushed fields: domain, securityScore, grade, hasMx, mxRecords, hasSpf, spfRecord, dmarcPolicy, dmarcRecord, hasCaa, nsRecords, hasHsts, hasCsp, httpsReachable",
+   "Score signals: SPF 20, DMARC reject 25 / quarantine 18 / record without policy tag 8, CAA 10, HTTPS 15, HSTS 10, CSP 10, X-Frame-Options 10",
+   "Grades map from the score: A at 85+, B at 70, C at 50, D below 50",
+   "domains input takes names or URLs, up to 5,000 per run",
+   "X-Frame-Options contributes to the score but is not returned as its own field",
+   "Configuration check of published records, not a penetration test"
+  ]
+ },
+ {
+  "slug": "evm-token-honeypot-dex-liquidity-scanner",
+  "title": "EVM token honeypot and DEX liquidity scanner, $0.36 per 1,000 tokens",
+  "body": "GoPlus supplies the contract security flags and DexScreener supplies the market data, and both land in one row per ERC-20 contract. The row carries isHoneypot, a verdict of SAFE, CAUTION or HONEYPOT_OR_HIGH_RISK, and the riskScore from 0 to 100 behind that verdict.\n\nAlso included: buyTaxPct and sellTaxPct as percentages, priceUsd, liquidityUsd, volume24hUsd, the pairUrl of the deepest pool, tokenSymbol, tokenName, holderCount, dexId, and the contract flags isOpenSource, isMintable and isProxy. Every row carries riskFlags naming the reasons behind its score: honeypot, unverified source code, high buy tax, high sell tax, mintable, proxy contract, low liquidity.\n\nThe chain input takes an EVM chain ID, 8453 for Base by default, and the schema also lists 1 for Ethereum, 56 for BSC, 42161 for Arbitrum, 137 for Polygon and 10 for Optimism. The address input takes a list of contract addresses, up to 500 per run. If one of the two API calls fails, the row is still written with whatever that source returned.\n\nPricing: from $0.36 per 1,000 tokens, $0.50 on the Free plan, $0 start fee, charged per event. The $0.36 from-price is below the $5.50 median of the 4 comparable tools in the Apify Store that publish prices, and it is the lowest price among them. Store: https://apify.com/mr.xiao/evm-token-honeypot-dex-liquidity-scanner",
+  "price_line": "from $0.36 per 1,000 tokens, $0.50 on the Free plan, $0 start fee, charged per event. The $0.36 from-price is below the $5.50 median of the 4 comparable tools in the Apify Store that publish prices, and it is the lowest price among them.",
+  "subreddit_suggestions": [
+   "r/DeFi",
+   "r/CryptoCurrency",
+   "r/ethdev"
+  ],
+  "facts_used": [
+   "GoPlus security flags and DexScreener market data merged into one row per contract",
+   "verdict is SAFE, CAUTION or HONEYPOT_OR_HIGH_RISK with riskScore 0-100 and isHoneypot",
+   "riskFlags name honeypot, unverified source code, high buy tax, high sell tax, mintable, proxy contract, low liquidity",
+   "Chain input 8453 for Base by default; schema also lists 1, 56, 42161, 137, 10; up to 500 addresses per run",
+   "Row also carries buyTaxPct, sellTaxPct, priceUsd, liquidityUsd, volume24hUsd, pairUrl, holderCount, dexId"
+  ]
+ },
+ {
+  "slug": "eu-vies-vat-iban-invoice-validator",
+  "title": "EU VIES VAT, IBAN and invoice checks, $2.16 per 1,000 verifications",
+  "body": "One run covers three EU compliance checks on every counterparty record: a live VAT lookup against the European Commission's VIES API, an ISO 13616 Mod-97 IBAN check, and an exact-decimal reconciliation of invoice VAT and line totals. A record that needs only one of the three is still one billed verification.\n\nvatVerification returns isValid together with the registered companyName, companyAddress, countryCode, vatNumber and status, so the registered name and address can be compared against the counterparty on file instead of reading valid and nothing else. ibanVerification returns the iban, valid and the country prefix. invoiceReconciled is true only when every line total and the grand total agree, computedGrandTotal is the recalculated total, and discrepancies lists each failing id with its computed and reported amount.\n\nThe input is a records array of recordId, vatNumber, iban, currency, lineItems and reportedGrandTotal, and every field is optional. recordId echoes the identifier you supplied, so results join straight back to your supplier list. Each VAT lookup is a single live request with a 15-second timeout. It validates the data you supply; counterparty risk is a separate decision.\n\nPricing: from $2.16 per 1,000 verifications, $3.00 on the Free plan, $0 start fee, charged per event. The $2.16 from-price is below the $4.00 median of the 3 comparable tools in the Apify Store that publish prices, and it is the lowest price among them.\nStore: https://apify.com/mr.xiao/eu-vies-vat-iban-invoice-validator",
+  "price_line": "from $2.16 per 1,000 verifications, $3.00 on the Free plan, $0 start fee, charged per event. The $2.16 from-price is below the $4.00 median of the 3 comparable tools in the Apify Store that publish prices, and it is the lowest price among them.",
+  "subreddit_suggestions": [
+   "r/Accounting",
+   "r/fintech",
+   "r/Bookkeeping"
+  ],
+  "facts_used": [
+   "One record carries three checks: live VIES VAT lookup, ISO 13616 Mod-97 IBAN check, exact-decimal invoice reconciliation",
+   "vatVerification returns isValid, companyName, companyAddress, countryCode, vatNumber, status",
+   "invoiceReconciled is true only when line totals and the grand total agree; discrepancies lists id, computed, reported",
+   "recordId echoes the supplied identifier; vatNumber, iban, currency, lineItems and reportedGrandTotal are all optional",
+   "Each VAT lookup is one live VIES request with a 15-second timeout"
+  ]
+ },
+ {
+  "slug": "github-repo-contributors-leads-extractor",
+  "title": "GitHub repo contributors extractor, $0.49 per 1,000 profiles",
+  "body": "Point it at public repositories in owner/repo form and it returns the top contributors as enriched developer profiles. Each row carries username, name, repo, company, location, publicEmail, twitterHandle, profileUrl, followers, blogUrl, bio, contributions and publicRepos.\n\nOnly public profile data is read. A field the profile does not publish stays empty instead of being guessed, so a downstream filter on company or location never works on a fabricated row. The repository input takes up to 20 repositories per run, and the number of contributors to enrich per repo is 1 to 200 with a default of 15.\n\nCalls are anonymous, so they stay inside GitHub's unauthenticated rate limit and a large list is better split into several runs. The input schema notes that an unauthenticated run is practically bound by roughly 50 profiles per run. Accounts whose login ends in [bot] are skipped. The actor reads the public contributors endpoint and the public user profile endpoint directly, so there is nothing to configure and no login anywhere.\n\nPricing: from $0.49 per 1,000 profiles, $0.60 on the Free plan, $0 start fee, charged per event. The $0.49 from-price is below the $0.68 median of the 12 comparable tools in the Apify Store that publish prices. Store: https://apify.com/mr.xiao/github-repo-contributors-leads-extractor",
+  "price_line": "from $0.49 per 1,000 profiles, $0.60 on the Free plan, $0 start fee, charged per event. The $0.49 from-price is below the $0.68 median of the 12 comparable tools in the Apify Store that publish prices.",
+  "subreddit_suggestions": [
+   "r/opensource",
+   "r/programming",
+   "r/webdev"
+  ],
+  "facts_used": [
+   "Reads the public GitHub contributors and user profile REST endpoints unauthenticated",
+   "Pushed fields: repo, username, name, company, location, publicEmail, twitterHandle, profileUrl, followers, blogUrl, bio, contributions, publicRepos",
+   "Profile fields that are not published stay empty instead of being guessed",
+   "Up to 20 repositories per run; contributors to enrich 1-200 per repo, default 15",
+   "Unauthenticated runs are practically bound by roughly 50 profiles per run; logins ending in [bot] are skipped"
+  ]
+ },
+ {
+  "slug": "hacker-news-jobs-posts-comments-scraper",
+  "title": "Hacker News posts, job threads and comments, $0.18 per 1,000 items",
+  "body": "It reads the official Hacker News Algolia API and returns one dataset row per story, comment or parsed job lead. You choose the mode: who_is_hiring, which is the default, front_page, show_hn, ask_hn or keyword_search.\n\nIn the who_is_hiring mode each comment in the monthly thread is parsed into titleOrCompany, isRemote, applyOrTargetUrl and contactEmail, so a job line comes back as its own row. Every row in every mode also carries author, points, createdAt, mode, itemId, hnUrl and the comment text, so a row can be traced back to the exact Hacker News item it came from.\n\nThe optional keyword input filters the search and the max items input runs from 1 to 2,000 with a default of 50. The who_is_hiring mode walks the comment pages of the newest monthly thread, while the other modes page through the index in blocks of 100 hits. Rows are pushed in batches of 100. No API key, no browser and no proxy in the loop, only the public read endpoints.\n\nPricing: from $0.18 per 1,000 items, $0.25 on the Free plan, $0 start fee, charged per event. The $0.18 from-price is below the $1.34 median of the 20 comparable tools in the Apify Store that publish prices, and it is the lowest price among them. Store: https://apify.com/mr.xiao/hacker-news-jobs-posts-comments-scraper",
+  "price_line": "from $0.18 per 1,000 items, $0.25 on the Free plan, $0 start fee, charged per event. The $0.18 from-price is below the $1.34 median of the 20 comparable tools in the Apify Store that publish prices, and it is the lowest price among them.",
+  "subreddit_suggestions": [
+   "r/hiring",
+   "r/startups",
+   "r/Entrepreneur"
+  ],
+  "facts_used": [
+   "Uses the official HN Algolia API with modes who_is_hiring (default), front_page, show_hn, ask_hn, keyword_search",
+   "Job-lead rows parse titleOrCompany, isRemote, applyOrTargetUrl and contactEmail",
+   "Every row also carries author, points, createdAt, mode, itemId, hnUrl, text, numComments and threadTitle",
+   "Max items 1-2000, default 50; rows are pushed in batches of 100",
+   "who_is_hiring walks the comment pages of the newest monthly thread"
+  ]
+ },
+ {
+  "slug": "iso-20022-xml-payment-validator",
+  "title": "ISO 20022 XML payment validator, $2.88 per 1,000 validations",
+  "body": "One run covers three ISO 20022 message types, pain.001 customer credit transfer, camt.053 statement and pacs.008 direct debit, in XML or JSON, and applies four checks to each batch.\n\nThe declared control sum is reconciled against the sum of the transaction amounts using exact decimal arithmetic, so a file that is half a cent out is caught. The declared NbOfTxs is compared with the number of entries actually present and a mismatch is reported as TX_COUNT_MISMATCH. Every IBAN is verified with the ISO 13616 Mod-97 checksum and every SWIFT BIC against the 8-or-11 character BICFI format.\n\nEach row carries valid, messageStandard, transactionCount, currenciesDetected, declaredControlSum, computedControlSum, ibanChecksPassed, errorCount and an errors array that names the rule that failed with its id, code and the declared, computed and delta values. A batch with zero transactions is reported as invalid, and nothing leaves your run: the validation is deterministic and makes no outbound requests at all.\n\nPricing: from $2.88 per 1,000 validations, $4.00 on the Free plan, $0 start fee, charged per event. No other ISO 20022 validator in the Apify Store publishes a price, so there is no comparable price to benchmark against.\nStore: https://apify.com/mr.xiao/iso-20022-xml-payment-validator",
+  "price_line": "from $2.88 per 1,000 validations, $4.00 on the Free plan, $0 start fee, charged per event. No other ISO 20022 validator in the Apify Store publishes a price, so there is no comparable price to benchmark against.",
+  "subreddit_suggestions": [
+   "r/payments",
+   "r/fintech",
+   "r/banking"
+  ],
+  "facts_used": [
+   "Handles pain.001, camt.053 and pacs.008 in XML or JSON; messageStandard reports the detected standard",
+   "declaredControlSum reconciled against computedControlSum with exact decimal arithmetic",
+   "Declared NbOfTxs compared with the entries present; mismatch reported as TX_COUNT_MISMATCH",
+   "IBAN checked with ISO 13616 Mod-97 (INVALID_IBAN_MOD97) and BIC against the 8-or-11 character BICFI format (INVALID_SWIFT_BIC)",
+   "valid is true only when there are no errors and at least one transaction; errors carry id, code, declared, computed, delta",
+   "Validation runs locally with no outbound requests"
+  ]
+ },
+ {
+  "slug": "osv-kev-sbom-supply-chain-auditor",
+  "title": "SBOM dependency auditor with OSV and CISA KEV, $2.88 per 1,000 audits",
+  "body": "One run covers four package ecosystems, npm, PyPI, Go and crates.io, and checks every dependency on four axes: a live OSV.dev advisory match, a CISA KEV active-exploit cross-check, a typosquat name comparison and an install-hook scan. One audit is one dependency manifest, and ecosystem is reported per row.\n\nEach row carries projectName, ecosystem, verdict (BLOCK, CAUTION or SAFE), riskScore from 0 to 100, packagesScanned, findingsCount, liveOsvVulnerabilityCount and cisaKevActivelyExploitedCount. The findings array lists the matched vulnerabilityIds and the affected target. A TYPOSQUAT_SUSPECT finding names the similarTo package when a dependency is within one edit of a well-known name, and a MALICIOUS_INSTALL_HOOK finding names the script target and the matched pattern in preinstall, install, postinstall or prepare hooks.\n\nThe input is a manifests array of projectName, ecosystem, scripts and dependencies. Within a manifest the first 80 dependencies are sent to the OSV.dev batch endpoint, and the typosquat comparison runs against a fixed list of 20 well-known package names. It is a screening gate to run in front of npm install, pip install or a CI dependency step, not a full security review.\n\nPricing: from $2.88 per 1,000 audits, $4.00 on the Free plan, $0 start fee, charged per event. The $2.88 from-price is below the $6.00 median of the 7 comparable tools in the Apify Store that publish prices.\nStore: https://apify.com/mr.xiao/osv-kev-sbom-supply-chain-auditor",
+  "price_line": "from $2.88 per 1,000 audits, $4.00 on the Free plan, $0 start fee, charged per event. The $2.88 from-price is below the $6.00 median of the 7 comparable tools in the Apify Store that publish prices.",
+  "subreddit_suggestions": [
+   "r/devops",
+   "r/infosec",
+   "r/sysadmin"
+  ],
+  "facts_used": [
+   "Four ecosystems npm, PyPI, Go and crates.io; one audit is one dependency manifest",
+   "Four checks per dependency: live OSV.dev advisory match, CISA KEV cross-check, typosquat comparison, install-hook scan",
+   "findings entries carry severity, type, target, vulnerabilityIds, cisaKevExploited; TYPOSQUAT_SUSPECT names similarTo and MALICIOUS_INSTALL_HOOK names the matched pattern",
+   "verdict BLOCK, CAUTION or SAFE with riskScore 0-100, packagesScanned and findingsCount",
+   "First 80 dependencies per manifest go to the OSV.dev batch endpoint; typosquat list is a fixed 20 names",
+   "Manifest input: projectName, ecosystem, scripts, dependencies"
+  ]
+ },
+ {
+  "slug": "remote-jobs-aggregator-remotive-arbeitnow",
+  "title": "Remotive, Arbeitnow and Jobicy remote jobs, $0.40 per 1,000 jobs",
+  "body": "Three remote-job APIs in one dataset: Remotive, Arbeitnow and Jobicy. Every posting is normalized to the same fields, and each row carries source, so the three feeds stay distinguishable in the dataset.\n\nsalary is filled from the source listing and left empty when the source omits it. applyUrl points at the employer's posting rather than at a search page. The row also carries jobId, company, title, location, category, tags and publishedAt, which gives you the fields to filter on and to check freshness.\n\nThe keyword input matches on title, company and tags, and maxJobs caps the total across all three sources between 1 and 2,000 with a default of 50. The actor calls the three public JSON endpoints directly, so there is no proxy and no scraping of HTML pages in the loop, and no API key or login is needed.\n\nPricing: from $0.40 per 1,000 jobs, $0.55 on the Free plan, $0 start fee, charged per event. The $0.40 from-price is below the $2.00 median of the 13 comparable tools in the Apify Store that publish prices. Store: https://apify.com/mr.xiao/remote-jobs-aggregator-remotive-arbeitnow",
+  "price_line": "from $0.40 per 1,000 jobs, $0.55 on the Free plan, $0 start fee, charged per event. The $0.40 from-price is below the $2.00 median of the 13 comparable tools in the Apify Store that publish prices.",
+  "subreddit_suggestions": [
+   "r/hiring",
+   "r/startups",
+   "r/Entrepreneur"
+  ],
+  "facts_used": [
+   "Remotive, Arbeitnow and Jobicy public job APIs called directly, no proxy and no HTML scraping",
+   "Pushed fields: source, jobId, company, title, location, salary, category, tags, applyUrl, publishedAt",
+   "salary left empty when the source omits it; applyUrl points at the employer's posting",
+   "keyword matches on title, company and tags",
+   "maxJobs caps the total across all three sources, 1-2000, default 50"
+  ]
+ },
+ {
+  "slug": "sec-edgar-insider-form4-8k-filings-tracker",
+  "title": "SEC EDGAR Form 4 and 8-K filings tracker, $0.50 per 1,000 filings",
+  "body": "It reads the official US SEC EDGAR submissions feed and returns one row per filing for any US public ticker: Form 4 insider transactions, 8-K material events, 10-K and 10-Q, or any other form code you filter for. Every row links straight to the primary document on sec.gov.\n\nEach row carries ticker, cik, companyName, form, filingDate, reportDate, primaryDocDescription, filingUrl and the accessionNumber of that filing, so you can join it against other SEC datasets. The EDGAR endpoints are public and no third-party filing mirror is scraped.\n\nThe ticker input takes up to 100 US public tickers per run, and each ticker is resolved to a CIK before its submissions feed is read. The form filter takes SEC form codes, with 4, 8-K, 10-K and 10-Q by default and others such as 13F-HR can be added. Filings returned per ticker run from 1 to 200 with a default of 20. This is a document tracker: it reports what was filed and when, and does not interpret whether a filing is good or bad news.\n\nPricing: from $0.50 per 1,000 filings, $0.70 on the Free plan, $0 start fee, charged per event. The $0.50 from-price is below the $2.00 median of the 7 comparable tools in the Apify Store that publish prices. Store: https://apify.com/mr.xiao/sec-edgar-insider-form4-8k-filings-tracker",
+  "price_line": "from $0.50 per 1,000 filings, $0.70 on the Free plan, $0 start fee, charged per event. The $0.50 from-price is below the $2.00 median of the 7 comparable tools in the Apify Store that publish prices.",
+  "subreddit_suggestions": [
+   "r/fintech",
+   "r/investing",
+   "r/quant"
+  ],
+  "facts_used": [
+   "Reads the SEC EDGAR submissions feed after resolving tickers to CIKs",
+   "Pushed fields: ticker, cik, companyName, form, filingDate, reportDate, accessionNumber, primaryDocDescription, filingUrl",
+   "Default form filter is 4, 8-K, 10-K, 10-Q; other codes such as 13F-HR can be added",
+   "Up to 100 tickers per run; filings returned per ticker 1-200, default 20",
+   "Reports what was filed and when without interpreting the filing"
+  ]
+ },
+ {
+  "slug": "sec-edgar-xbrl-financials-ratios",
+  "title": "SEC EDGAR XBRL financials and ratios, $1.99 per 1,000 reports",
+  "body": "It reads the XBRL facts the SEC publishes and normalizes them into one fixed schema per company. One report covers six normalized metrics, revenue, netIncome, cashAndEquivalents, totalAssets, totalLiabilities and operatingCashFlow, plus three ratios computed from them.\n\nEach metric carries its valueUsd together with the periodEnd, form, fiscalYear, fiscalPeriod and filed date the number came from, and the XBRL concept tag behind it. computedRatios holds netProfitMarginPct, debtToAssetsPct and liabilitiesToCashMultiple, computed only from metrics the filer actually reported. The mapping is explicit: a metric is either present with a value and its period, or absent and marked absent. Nothing is estimated to fill a gap.\n\nThe input takes a list of US stock tickers or raw CIK strings, and every company contributes one report, so a run of N tickers produces N reports. Figures are read from 10-K, 10-Q and 20-F filings using the reported US-GAAP tags with an IFRS fallback for foreign private issuers. A symbol that is not in the SEC ticker registry is skipped with a warning, and each row keeps the sourceUrl of the company-facts document it was built from.\n\nPricing: from $1.99 per 1,000 reports, $2.50 on the Free plan, $0 start fee, charged per event. The $1.99 from-price is below the $2.00 median of the 7 comparable tools in the Apify Store that publish prices. The price covers a full report: computed ratios (net margin, debt-to-assets, liabilities-to-cash) plus links back to the source filings, which generic filing scrapers do not return.\nStore: https://apify.com/mr.xiao/sec-edgar-xbrl-financials-ratios",
+  "price_line": "from $1.99 per 1,000 reports, $2.50 on the Free plan, $0 start fee, charged per event. The $1.99 from-price is below the $2.00 median of the 7 comparable tools in the Apify Store that publish prices. The price covers a full report: computed ratios (net margin, debt-to-assets, liabilities-to-cash) plus links back to the source filings, which generic filing scrapers do not return.",
+  "subreddit_suggestions": [
+   "r/fintech",
+   "r/quant",
+   "r/investing"
+  ],
+  "facts_used": [
+   "Reads SEC companyfacts XBRL documents and the SEC ticker-to-CIK registry",
+   "Six normalized metrics per company: revenue, netIncome, cashAndEquivalents, totalAssets, totalLiabilities, operatingCashFlow",
+   "Each metric carries valueUsd, periodEnd, form, fiscalYear, fiscalPeriod, filed and the XBRL concept",
+   "computedRatios holds netProfitMarginPct, debtToAssetsPct and liabilitiesToCashMultiple",
+   "Figures read from 10-K, 10-Q and 20-F with an IFRS fallback for foreign private issuers",
+   "One report per company; a ticker missing from the registry is skipped with a warning"
+  ]
+ },
+ {
+  "slug": "shopify-store-products-prices-scraper",
+  "title": "Shopify product and price scraper, $0.32 per 1,000 products",
+  "body": "It reads a Shopify storefront's public JSON catalog over HTTPS, with no headless browser and no page rendering, and returns one row per product with variant prices, compare-at discounts and stock status.\n\nEach row carries storeDomain, productId, handle, title, vendor, productType, productUrl, minPrice, maxPrice, maxDiscountPct computed from the variant compareAtPrice, inStock, variantCount, primaryImage, tags, publishedAt and updatedAt, plus a variants array with id, title, sku, price, compareAtPrice and available. Prices sit at variant level, so a discount is a field you can read instead of a number you reconstruct later.\n\nstoreUrls takes store root URLs such as https://brand.com or collection URLs, and a bare domain works too. maxProductsPerStore runs from 1 to 10,000 per URL with a default of 50, and each URL is paged in batches of up to 250 products. The catalog is read exactly as the storefront publishes it, so the prices are the ones a shopper sees. A store URL that returns no items is logged as a warning and the remaining URLs still complete.\n\nPricing: from $0.32 per 1,000 products, $0.45 on the Free plan, $0 start fee, charged per event. The $0.32 from-price is below the $1.80 median of the 17 comparable tools in the Apify Store that publish prices, and it is the lowest price among them. Store: https://apify.com/mr.xiao/shopify-store-products-prices-scraper",
+  "price_line": "from $0.32 per 1,000 products, $0.45 on the Free plan, $0 start fee, charged per event. The $0.32 from-price is below the $1.80 median of the 17 comparable tools in the Apify Store that publish prices, and it is the lowest price among them.",
+  "subreddit_suggestions": [
+   "r/ecommerce",
+   "r/ShopifyDevelopers",
+   "r/dropshipping"
+  ],
+  "facts_used": [
+   "Reads the public products.json catalog endpoints over HTTPS with no headless browser",
+   "Pushed fields: storeDomain, productId, handle, title, vendor, productType, productUrl, minPrice, maxPrice, maxDiscountPct, inStock, variantCount, primaryImage, tags, publishedAt, updatedAt, variants",
+   "variants entries carry id, title, sku, price, compareAtPrice, available",
+   "storeUrls accepts root or collection URLs; maxProductsPerStore 1-10000, default 50, paged in batches of up to 250"
+  ]
+ },
+ {
+  "slug": "website-email-phone-social-tech-extractor",
+  "title": "Website email, phone and tech stack extractor, $0.58 per 1,000 sites",
+  "body": "It crawls a company website over HTTPS, the home page plus the contact, about, imprint and privacy pages it links to, and returns the email addresses, phone numbers, social profiles and detected technologies found on those pages.\n\nEach row carries primaryEmail, emails (up to 20 per site), emailsCount, phones (up to 8), linkedinUrl, twitterUrl, githubUrl, instagramUrl, facebookUrl, youtubeUrl, and a techStack with techStackSummary covering 24 named technologies such as Shopify, WordPress, Next.js, Stripe, HubSpot and Cloudflare. domain, url, pageTitle, pagesCrawled and httpStatus give you the crawl trace for each row.\n\nurls takes up to 10,000 per run and maxSubpagesPerSite runs from 0 to 6 with a default of 3. A subpage is followed only when the link path or anchor text contains contact, about, imprint, impressum, privacy, legal or support and the link stays on the same domain. Every email and phone number in the output appears on a page the site publishes itself: nothing is guessed and no form is submitted.\n\nPricing: from $0.58 per 1,000 sites, $0.80 on the Free plan, $0 start fee, charged per event. The $0.58 from-price is below the $3.50 median of the 15 comparable tools in the Apify Store that publish prices, and it is the lowest price among them. Store: https://apify.com/mr.xiao/website-email-phone-social-tech-extractor",
+  "price_line": "from $0.58 per 1,000 sites, $0.80 on the Free plan, $0 start fee, charged per event. The $0.58 from-price is below the $3.50 median of the 15 comparable tools in the Apify Store that publish prices, and it is the lowest price among them.",
+  "subreddit_suggestions": [
+   "r/leadgeneration",
+   "r/coldemail",
+   "r/startups"
+  ],
+  "facts_used": [
+   "Crawls the home page plus same-domain contact, about, imprint, impressum, privacy, legal and support subpages",
+   "Pushed fields: domain, url, httpStatus, pagesCrawled, pageTitle, emailsCount, primaryEmail, emails, phones, six social URLs, techStack, techStackSummary",
+   "techStack covers 24 named technologies; up to 20 emails and 8 phones are kept per site",
+   "urls accepts up to 10,000 per run; maxSubpagesPerSite 0-6, default 3",
+   "Emails and phones come only from pages the site publishes; no guessing, no form submission"
+  ]
+ },
+ {
+  "slug": "ai-agent-x402-mcp-llms-txt-auditor",
+  "title": "AI crawler, llms.txt and x402 readiness audit, $3.60 per 1,000 audits",
+  "body": "One run covers 14 AI crawler verdicts per domain, a robots.txt verdict for each of 14 crawler user-agents, plus three agent-readiness checks: the structure of /llms.txt, the /.well-known/x402 agent payment metadata and OpenAPI payment-spec discoverability. That is 17 checks per domain.\n\nbotVerdicts reports one entry per crawler as BLOCKED, EXPLICITLY_ALLOWED, ALLOWED_BY_DEFAULT or ALLOWED_NO_ROBOTS_TXT, and aiBotsAllowed shows how many of the 14 are not blocked, in the form 14/14. The 14 crawlers are GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-Web, PerplexityBot, Google-Extended, Applebot-Extended, CCBot, Bytespider, Amazonbot, Meta-ExternalAgent, DuckAssistBot and Cohere-ai.\n\nhasValidLlmsTxt is true only when the file is served, longer than 40 characters and not an HTML fallback page. hasValidX402Manifest is true when the manifest parses as JSON and carries x402Version, resources or services. hasOpenApiPaymentSpec is true when /openapi.json is served and contains x-payment-info or a 402 reference. You also get agentReadinessScore, grade and recommendations naming the exact files to publish. robots.txt is fetched once per domain and its rules are evaluated per crawler, so there is no 14-request crawl.\n\nPricing: from $3.60 per 1,000 audits, $5.00 on the Free plan, $0 start fee, charged per event. The $3.60 from-price is below the $50.00 median of the 7 comparable tools in the Apify Store that publish prices, and it is the lowest price among them.\nStore: https://apify.com/mr.xiao/ai-agent-x402-mcp-llms-txt-auditor",
+  "price_line": "from $3.60 per 1,000 audits, $5.00 on the Free plan, $0 start fee, charged per event. The $3.60 from-price is below the $50.00 median of the 7 comparable tools in the Apify Store that publish prices, and it is the lowest price among them.",
+  "subreddit_suggestions": [
+   "r/AI_Agents",
+   "r/MCP",
+   "r/SEO"
+  ],
+  "facts_used": [
+   "botVerdicts covers 14 crawler user-agents: GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-Web, PerplexityBot, Google-Extended, Applebot-Extended, CCBot, Bytespider, Amazonbot, Meta-ExternalAgent, DuckAssistBot, Cohere-ai",
+   "Verdicts are BLOCKED, EXPLICITLY_ALLOWED, ALLOWED_BY_DEFAULT, ALLOWED_NO_ROBOTS_TXT; aiBotsAllowed is a ratio such as 14/14",
+   "hasValidLlmsTxt requires the file to be served, longer than 40 characters and not an HTML fallback",
+   "hasValidX402Manifest requires JSON with x402Version, resources or services; hasOpenApiPaymentSpec requires /openapi.json with x-payment-info or a 402 reference",
+   "agentReadinessScore 0-100, grade A-D and recommendations naming the files to publish",
+   "robots.txt is fetched once per domain and evaluated per crawler; four HTTP fetches per domain"
+  ]
+ }
+]

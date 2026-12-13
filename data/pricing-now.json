@@ -1,0 +1,524 @@
+[
+  {
+    "slug": "remote-jobs-aggregator-remotive-arbeitnow",
+    "id": "zeFSU06zS6aKIPsEp",
+    "title": "Remote Jobs Aggregator (Remotive, Arbeitnow & Jobicy)",
+    "descLen": 266,
+    "seoDescLen": 152,
+    "isPublic": true,
+    "modifiedAt": "2026-12-13T08:03:00.752Z",
+    "eventTitle": "Remote job extracted",
+    "eventDescription": "Charged per normalized remote job posting pushed to the dataset.",
+    "tiers": {
+      "FREE": 0.00055,
+      "BRONZE": 0.000495,
+      "SILVER": 0.000451,
+      "GOLD": 0.000396,
+      "PLATINUM": 0.000396,
+      "DIAMOND": 0.000396
+    },
+    "margin": 0.2,
+    "version": "0.5",
+    "versions": [
+      "0.1",
+      "0.2",
+      "0.3",
+      "0.4",
+      "0.5"
+    ],
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 2,
+      "totalPayingUsers": null,
+      "actorReviewCount": 0,
+      "bookmarkCount": 0,
+      "totalEarnedUsd": null
+    }
+  },
+  {
+    "slug": "hacker-news-jobs-posts-comments-scraper",
+    "id": "Was8ThPbMbar6VUhT",
+    "title": "Hacker News Posts, Who Is Hiring Jobs & Comments",
+    "descLen": 254,
+    "seoDescLen": 156,
+    "isPublic": true,
+    "modifiedAt": "2026-12-13T08:02:56.207Z",
+    "eventTitle": "Hacker News item extracted",
+    "eventDescription": "Charged per Hacker News story, Show HN startup, job listing, or comment pushed to dataset.",
+    "tiers": {
+      "FREE": 0.00025,
+      "BRONZE": 0.000225,
+      "SILVER": 0.000205,
+      "GOLD": 0.00018,
+      "PLATINUM": 0.00018,
+      "DIAMOND": 0.00018
+    },
+    "margin": 0.2,
+    "version": "0.5",
+    "versions": [
+      "0.1",
+      "0.2",
+      "0.3",
+      "0.4",
+      "0.5"
+    ],
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 3,
+      "totalPayingUsers": null,
+      "actorReviewCount": 0,
+      "bookmarkCount": 0,
+      "totalEarnedUsd": null
+    }
+  },
+  {
+    "slug": "evm-token-honeypot-dex-liquidity-scanner",
+    "id": "NUaWMi8FfuvNsT33L",
+    "title": "EVM Token Honeypot, Tax & DEX Liquidity Scanner",
+    "descLen": 271,
+    "seoDescLen": 158,
+    "isPublic": true,
+    "modifiedAt": "2026-12-13T08:00:42.194Z",
+    "eventTitle": "Token audited",
+    "eventDescription": "Charged per audited ERC-20 token contract with GoPlus security flags and live DexScreener liquidity.",
+    "tiers": {
+      "FREE": 0.0005,
+      "BRONZE": 0.00045,
+      "SILVER": 0.00041,
+      "GOLD": 0.00036,
+      "PLATINUM": 0.00036,
+      "DIAMOND": 0.00036
+    },
+    "margin": 0.2,
+    "version": "0.4",
+    "versions": [
+      "0.1",
+      "0.2",
+      "0.3",
+      "0.4"
+    ],
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 2,
+      "totalPayingUsers": null,
+      "actorReviewCount": 0,
+      "bookmarkCount": 0,
+      "totalEarnedUsd": null
+    }
+  },
+  {
+    "slug": "domain-dns-spf-dmarc-ssl-security-auditor",
+    "id": "astv3bpyDcleIgRZI",
+    "title": "Bulk Domain DNS, SPF, DMARC & Security Auditor",
+    "descLen": 246,
+    "seoDescLen": 150,
+    "isPublic": true,
+    "modifiedAt": "2026-12-13T07:32:58.770Z",
+    "eventTitle": "Domain audited",
+    "eventDescription": "Charged per audited domain with live DNS, SPF, DMARC, CAA and HTTP security header posture.",
+    "tiers": {
+      "FREE": 0.00045,
+      "BRONZE": 0.000405,
+      "SILVER": 0.000369,
+      "GOLD": 0.000324,
+      "PLATINUM": 0.000324,
+      "DIAMOND": 0.000324
+    },
+    "margin": 0.2,
+    "version": "0.3",
+    "versions": [
+      "0.1",
+      "0.2",
+      "0.3"
+    ],
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 2,
+      "totalPayingUsers": null,
+      "actorReviewCount": 0,
+      "bookmarkCount": 0,
+      "totalEarnedUsd": null
+    }
+  },
+  {
+    "slug": "github-repo-contributors-leads-extractor",
+    "id": "ymdgDctLXdGKfFfsr",
+    "title": "GitHub Repo Contributors & Dev Leads Extractor",
+    "descLen": 270,
+    "seoDescLen": 155,
+    "isPublic": true,
+    "modifiedAt": "2026-12-13T07:58:58.958Z",
+    "eventTitle": "Developer profile extracted",
+    "eventDescription": "Charged per enriched GitHub contributor developer profile pushed to dataset.",
+    "tiers": {
+      "FREE": 0.0006,
+      "BRONZE": 0.00061,
+      "SILVER": 0.00056,
+      "GOLD": 0.00049,
+      "PLATINUM": 0.00049,
+      "DIAMOND": 0.00049
+    },
+    "margin": 0.2,
+    "version": "0.5",
+    "versions": [
+      "0.1",
+      "0.2",
+      "0.3",
+      "0.4",
+      "0.5"
+    ],
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 2,
+      "totalPayingUsers": null,
+      "actorReviewCount": 0,
+      "bookmarkCount": 0,
+      "totalEarnedUsd": null
+    }
+  },
+  {
+    "slug": "sec-edgar-insider-form4-8k-filings-tracker",
+    "id": "2QcoZIVguuHjnaVja",
+    "title": "SEC EDGAR Form 4 Insider & 8-K Filings Tracker",
+    "descLen": 269,
+    "seoDescLen": 149,
+    "isPublic": true,
+    "modifiedAt": "2026-12-13T08:03:21.683Z",
+    "eventTitle": "SEC filing extracted",
+    "eventDescription": "Charged per official SEC EDGAR filing record (Form 4, 8-K, 10-K, 10-Q) pushed to dataset.",
+    "tiers": {
+      "FREE": 0.0007,
+      "BRONZE": 0.00063,
+      "SILVER": 0.000574,
+      "GOLD": 0.000504,
+      "PLATINUM": 0.000504,
+      "DIAMOND": 0.000504
+    },
+    "margin": 0.2,
+    "version": "0.5",
+    "versions": [
+      "0.1",
+      "0.2",
+      "0.3",
+      "0.4",
+      "0.5"
+    ],
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 2,
+      "totalPayingUsers": null,
+      "actorReviewCount": 0,
+      "bookmarkCount": 0,
+      "totalEarnedUsd": null
+    }
+  },
+  {
+    "slug": "shopify-store-products-prices-scraper",
+    "id": "SWCSKxRMPe9NnUb2R",
+    "title": "Shopify Store Products, Prices & Variants Scraper",
+    "descLen": 247,
+    "seoDescLen": 159,
+    "isPublic": true,
+    "modifiedAt": "2026-12-13T07:33:09.810Z",
+    "eventTitle": "Shopify product extracted",
+    "eventDescription": "Charged per Shopify product with variants, pricing, discount % & inventory status.",
+    "tiers": {
+      "FREE": 0.00045,
+      "BRONZE": 0.000405,
+      "SILVER": 0.000369,
+      "GOLD": 0.000324,
+      "PLATINUM": 0.000324,
+      "DIAMOND": 0.000324
+    },
+    "margin": 0.2,
+    "version": "0.3",
+    "versions": [
+      "0.1",
+      "0.2",
+      "0.3"
+    ],
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 2,
+      "totalPayingUsers": null,
+      "actorReviewCount": 0,
+      "bookmarkCount": 0,
+      "totalEarnedUsd": null
+    }
+  },
+  {
+    "slug": "website-email-phone-social-tech-extractor",
+    "id": "n2WBk3NVjpJhWpFiQ",
+    "title": "Website Email, Phone, Social & Tech Stack Finder",
+    "descLen": 257,
+    "seoDescLen": 184,
+    "isPublic": true,
+    "modifiedAt": "2026-12-13T06:52:53.458Z",
+    "eventTitle": "Website contact & tech profile enriched",
+    "eventDescription": "Charged per company website crawled and enriched with contacts, social links, and tech stack.",
+    "tiers": {
+      "FREE": 0.0008,
+      "BRONZE": 0.00072,
+      "SILVER": 0.000656,
+      "GOLD": 0.000576,
+      "PLATINUM": 0.000576,
+      "DIAMOND": 0.000576
+    },
+    "margin": 0.2,
+    "version": "0.3",
+    "versions": [
+      "0.1",
+      "0.2",
+      "0.3"
+    ],
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 3,
+      "totalPayingUsers": null,
+      "actorReviewCount": 0,
+      "bookmarkCount": 0,
+      "totalEarnedUsd": null
+    }
+  },
+  {
+    "slug": "ats-jobs-scraper-greenhouse-lever-ashby",
+    "id": "yHdKhO1jcrZhaIspx",
+    "title": "Greenhouse, Lever & Ashby ATS Jobs Scraper",
+    "descLen": 277,
+    "seoDescLen": 154,
+    "isPublic": true,
+    "modifiedAt": "2026-12-13T07:32:33.597Z",
+    "eventTitle": "Job listing extracted",
+    "eventDescription": "Charged per live open job extracted from Greenhouse, Lever, or Ashby ATS boards.",
+    "tiers": {
+      "FREE": 0.0009,
+      "BRONZE": 0.00081,
+      "SILVER": 0.000738,
+      "GOLD": 0.000648,
+      "PLATINUM": 0.000648,
+      "DIAMOND": 0.000648
+    },
+    "margin": 0.2,
+    "version": "0.3",
+    "versions": [
+      "0.1",
+      "0.2",
+      "0.3"
+    ],
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 2,
+      "totalPayingUsers": null,
+      "actorReviewCount": 0,
+      "bookmarkCount": 0,
+      "totalEarnedUsd": null
+    }
+  },
+  {
+    "slug": "bulk-email-verifier-mx-spf-dmarc",
+    "id": "rfqgG146HJ5VbZw97",
+    "title": "Bulk Email Verifier & Validator (MX, SPF, DMARC)",
+    "descLen": 253,
+    "seoDescLen": 153,
+    "isPublic": true,
+    "modifiedAt": "2026-12-13T06:58:33.385Z",
+    "eventTitle": "Email verified",
+    "eventDescription": "Charged per verified email address with full multi-layer DNS/MX/SPF/DMARC & deliverability score.",
+    "tiers": {
+      "FREE": 0.00049,
+      "BRONZE": 0.000441,
+      "SILVER": 0.000402,
+      "GOLD": 0.000353,
+      "PLATINUM": 0.000353,
+      "DIAMOND": 0.000353
+    },
+    "margin": 0.2,
+    "version": "0.3",
+    "versions": [
+      "0.1",
+      "0.2",
+      "0.3"
+    ],
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 2,
+      "totalPayingUsers": null,
+      "actorReviewCount": 0,
+      "bookmarkCount": 0,
+      "totalEarnedUsd": null
+    }
+  },
+  {
+    "slug": "eu-vies-vat-iban-invoice-validator",
+    "id": "9ITxBEuFRavMboWGc",
+    "title": "EU VIES VAT, IBAN & Invoice Compliance Check",
+    "descLen": 270,
+    "seoDescLen": 181,
+    "isPublic": true,
+    "modifiedAt": "2026-12-13T07:33:19.774Z",
+    "eventTitle": "VAT/IBAN/Invoice verified",
+    "eventDescription": "Charged per verified EU VIES VAT, IBAN Mod-97 & exact-decimal invoice record.",
+    "tiers": {
+      "FREE": 0.003,
+      "BRONZE": 0.0027,
+      "SILVER": 0.00246,
+      "GOLD": 0.00216,
+      "PLATINUM": 0.00216,
+      "DIAMOND": 0.00216
+    },
+    "margin": 0.2,
+    "version": "0.3",
+    "versions": [
+      "0.1",
+      "0.2",
+      "0.3"
+    ],
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 3,
+      "totalPayingUsers": null,
+      "actorReviewCount": 0,
+      "bookmarkCount": 0,
+      "totalEarnedUsd": null
+    }
+  },
+  {
+    "slug": "ai-agent-x402-mcp-llms-txt-auditor",
+    "id": "SvJB3kNXjcRfNXeMS",
+    "title": "AI Crawler, llms.txt & x402 Readiness Audit",
+    "descLen": 284,
+    "seoDescLen": 175,
+    "isPublic": true,
+    "modifiedAt": "2026-12-13T07:33:24.584Z",
+    "eventTitle": "Domain readiness audited",
+    "eventDescription": "Charged per domain audited for 14 AI crawlers, llms.txt, MCP & x402 readiness.",
+    "tiers": {
+      "FREE": 0.005,
+      "BRONZE": 0.0045,
+      "SILVER": 0.0041,
+      "GOLD": 0.0036,
+      "PLATINUM": 0.0036,
+      "DIAMOND": 0.0036
+    },
+    "margin": 0.2,
+    "version": "0.3",
+    "versions": [
+      "0.1",
+      "0.2",
+      "0.3"
+    ],
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 4,
+      "totalPayingUsers": null,
+      "actorReviewCount": 0,
+      "bookmarkCount": 0,
+      "totalEarnedUsd": null
+    }
+  },
+  {
+    "slug": "osv-kev-sbom-supply-chain-auditor",
+    "id": "WQFOUkm6FTiUXQcS7",
+    "title": "SBOM & Dependency Security Auditor (OSV+KEV)",
+    "descLen": 271,
+    "seoDescLen": 175,
+    "isPublic": true,
+    "modifiedAt": "2026-12-13T06:52:04.425Z",
+    "eventTitle": "SBOM manifest audited",
+    "eventDescription": "Charged per audited package manifest with live OSV.dev CVEs, CISA KEV & hook detection.",
+    "tiers": {
+      "FREE": 0.004,
+      "BRONZE": 0.0036,
+      "SILVER": 0.00328,
+      "GOLD": 0.00288,
+      "PLATINUM": 0.00288,
+      "DIAMOND": 0.00288
+    },
+    "margin": 0.2,
+    "version": "0.3",
+    "versions": [
+      "0.1",
+      "0.2",
+      "0.3"
+    ],
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 3,
+      "totalPayingUsers": null,
+      "actorReviewCount": 0,
+      "bookmarkCount": 0,
+      "totalEarnedUsd": null
+    }
+  },
+  {
+    "slug": "sec-edgar-xbrl-financials-ratios",
+    "id": "NRJvsag4phwFc2Xyt",
+    "title": "SEC EDGAR XBRL Company Financials & Ratios",
+    "descLen": 282,
+    "seoDescLen": 182,
+    "isPublic": true,
+    "modifiedAt": "2026-12-13T08:02:29.469Z",
+    "eventTitle": "Company financials extracted",
+    "eventDescription": "Charged per normalized SEC EDGAR XBRL company financial statement & ratios record.",
+    "tiers": {
+      "FREE": 0.0025,
+      "BRONZE": 0.00249,
+      "SILVER": 0.00224,
+      "GOLD": 0.00199,
+      "PLATINUM": 0.00199,
+      "DIAMOND": 0.00199
+    },
+    "margin": 0.2,
+    "version": "0.6",
+    "versions": [
+      "0.1",
+      "0.2",
+      "0.3",
+      "0.4",
+      "0.5",
+      "0.6"
+    ],
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 2,
+      "totalPayingUsers": null,
+      "actorReviewCount": 0,
+      "bookmarkCount": 0,
+      "totalEarnedUsd": null
+    }
+  },
+  {
+    "slug": "iso-20022-xml-payment-validator",
+    "id": "HWnhSWarKemEoyKBn",
+    "title": "ISO 20022 XML Payment & Statement Validator",
+    "descLen": 289,
+    "seoDescLen": 181,
+    "isPublic": true,
+    "modifiedAt": "2026-12-13T07:33:36.852Z",
+    "eventTitle": "Payment message validated",
+    "eventDescription": "Charged per validated ISO-20022 XML message or payment batch delivered to the dataset.",
+    "tiers": {
+      "FREE": 0.004,
+      "BRONZE": 0.0036,
+      "SILVER": 0.00328,
+      "GOLD": 0.00288,
+      "PLATINUM": 0.00288,
+      "DIAMOND": 0.00288
+    },
+    "margin": 0.2,
+    "version": "0.3",
+    "versions": [
+      "0.1",
+      "0.2",
+      "0.3"
+    ],
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 4,
+      "totalPayingUsers": null,
+      "actorReviewCount": 0,
+      "bookmarkCount": 0,
+      "totalEarnedUsd": null
+    }
+  }
+]
