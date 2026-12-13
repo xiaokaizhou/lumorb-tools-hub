@@ -1,0 +1,251 @@
+[
+ {
+  "date": "2026-12-13",
+  "version": "v0.3",
+  "title": "Output schema corrected on all 15 actors",
+  "summary": "Every actor's dataset schema was re-derived from the code that pushes the records. Fields that were never emitted were removed, fields the code always sends were added, nullability was corrected and three actors had their field names aligned with the runtime keys. Pipelines that read the old schema should re-check field names before the next run.",
+  "items": [
+   {
+    "actor": "ai-agent-x402-mcp-llms-txt-auditor",
+    "title": "AI Crawler, llms.txt & x402 Readiness Audit",
+    "text": "+2 fields (botVerdicts, recommendations); 4 renamed (aiBotsAllowedCount→aiBotsAllowed, hasLlmsTxt→hasValidLlmsTxt, hasValidX402→hasValidX402Manifest, hasOpenApiPaymentMeta→hasOpenApiPaymentSpec); 7 type/nullability fixes"
+   },
+   {
+    "actor": "ats-jobs-scraper-greenhouse-lever-ashby",
+    "title": "Greenhouse, Lever & Ashby ATS Jobs Scraper",
+    "text": "+2 fields (jobId, employmentType)"
+   },
+   {
+    "actor": "bulk-email-verifier-mx-spf-dmarc",
+    "title": "Bulk Email Verifier & Validator (MX, SPF, DMARC)",
+    "text": "+6 fields (reason, primaryMx, hasSpf, isFreeProvider, suggestedFix, smtpCheck); 2 type/nullability fixes"
+   },
+   {
+    "actor": "domain-dns-spf-dmarc-ssl-security-auditor",
+    "title": "Bulk Domain DNS, SPF, DMARC & Security Auditor",
+    "text": "+6 fields (hasCaa, httpsReachable, spfRecord, dmarcRecord, mxRecords, nsRecords); 8 type/nullability fixes"
+   },
+   {
+    "actor": "eu-vies-vat-iban-invoice-validator",
+    "title": "EU VIES VAT, IBAN & Invoice Compliance Check",
+    "text": "+3 fields (vatVerification, ibanVerification, discrepancies); 3 type/nullability fixes"
+   },
+   {
+    "actor": "evm-token-honeypot-dex-liquidity-scanner",
+    "title": "EVM Token Honeypot, Tax & DEX Liquidity Scanner",
+    "text": "+10 fields (address, chainId, tokenName, isOpenSource, isMintable, isProxy…); 4 type/nullability fixes"
+   },
+   {
+    "actor": "github-repo-contributors-leads-extractor",
+    "title": "GitHub Repo Contributors & Dev Leads Extractor",
+    "text": "+4 fields (contributions, blogUrl, bio, publicRepos); 4 type/nullability fixes"
+   },
+   {
+    "actor": "hacker-news-jobs-posts-comments-scraper",
+    "title": "Hacker News Posts, Who Is Hiring Jobs & Comments",
+    "text": "+5 fields (threadTitle, itemId, numComments, text, hnUrl); 5 type/nullability fixes"
+   },
+   {
+    "actor": "iso-20022-xml-payment-validator",
+    "title": "ISO 20022 XML Payment & Statement Validator",
+    "text": "+3 fields (currenciesDetected, ibanChecksPassed, errors); 7 type/nullability fixes"
+   },
+   {
+    "actor": "osv-kev-sbom-supply-chain-auditor",
+    "title": "SBOM & Dependency Security Auditor (OSV+KEV)",
+    "text": "+2 fields (findingsCount, findings); 3 renamed (manifestId→projectName, liveOsvVulnerabilitiesFound→liveOsvVulnerabilityCount, cisaKevMatches→cisaKevActivelyExploitedCount); 7 type/nullability fixes"
+   },
+   {
+    "actor": "remote-jobs-aggregator-remotive-arbeitnow",
+    "title": "Remote Jobs Aggregator (Remotive, Arbeitnow & Jobicy)",
+    "text": "+2 fields (jobId, tags); 8 type/nullability fixes"
+   },
+   {
+    "actor": "sec-edgar-insider-form4-8k-filings-tracker",
+    "title": "SEC EDGAR Form 4 Insider & 8-K Filings Tracker",
+    "text": "+2 fields (cik, accessionNumber); 4 type/nullability fixes"
+   },
+   {
+    "actor": "sec-edgar-xbrl-financials-ratios",
+    "title": "SEC EDGAR XBRL Company Financials & Ratios",
+    "text": "+8 fields (sourceUrl, computedRatios, revenue, netIncome, cashAndEquivalents, totalAssets…); 5 dropped; 3 type/nullability fixes"
+   },
+   {
+    "actor": "shopify-store-products-prices-scraper",
+    "title": "Shopify Store Products, Prices & Variants Scraper",
+    "text": "+9 fields (productId, handle, productType, maxPrice, primaryImage, tags…); 3 type/nullability fixes"
+   },
+   {
+    "actor": "website-email-phone-social-tech-extractor",
+    "title": "Website Email, Phone, Social & Tech Stack Finder",
+    "text": "+9 fields (url, pagesCrawled, emails, phones, githubUrl, instagramUrl…); 5 type/nullability fixes"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "version": "v0.2",
+  "title": "Store descriptions and READMEs rewritten from the code",
+  "summary": "The public copy no longer promises fields the actors do not produce. Each README now lists the real inputs, the real output fields, the endpoints that are called and the published per-1,000 price, with a worked output example.",
+  "items": [
+   {
+    "actor": "ai-agent-x402-mcp-llms-txt-auditor",
+    "title": "AI Crawler, llms.txt & x402 Readiness Audit",
+    "text": "description and README rewritten from the source code, price set to $3.60 per 1,000 audits ($5.00 on the Free plan)"
+   },
+   {
+    "actor": "ats-jobs-scraper-greenhouse-lever-ashby",
+    "title": "Greenhouse, Lever & Ashby ATS Jobs Scraper",
+    "text": "description and README rewritten from the source code, price set to $0.65 per 1,000 jobs ($0.90 on the Free plan)"
+   },
+   {
+    "actor": "bulk-email-verifier-mx-spf-dmarc",
+    "title": "Bulk Email Verifier & Validator (MX, SPF, DMARC)",
+    "text": "description and README rewritten from the source code, price set to $0.35 per 1,000 emails ($0.49 on the Free plan)"
+   },
+   {
+    "actor": "domain-dns-spf-dmarc-ssl-security-auditor",
+    "title": "Bulk Domain DNS, SPF, DMARC & Security Auditor",
+    "text": "description and README rewritten from the source code, price set to $0.32 per 1,000 domains ($0.45 on the Free plan)"
+   },
+   {
+    "actor": "eu-vies-vat-iban-invoice-validator",
+    "title": "EU VIES VAT, IBAN & Invoice Compliance Check",
+    "text": "description and README rewritten from the source code, price set to $2.16 per 1,000 verifications ($3.00 on the Free plan)"
+   },
+   {
+    "actor": "evm-token-honeypot-dex-liquidity-scanner",
+    "title": "EVM Token Honeypot, Tax & DEX Liquidity Scanner",
+    "text": "description and README rewritten from the source code, price set to $0.36 per 1,000 tokens ($0.50 on the Free plan)"
+   },
+   {
+    "actor": "github-repo-contributors-leads-extractor",
+    "title": "GitHub Repo Contributors & Dev Leads Extractor",
+    "text": "description and README rewritten from the source code, price set to $0.49 per 1,000 profiles ($0.60 on the Free plan)"
+   },
+   {
+    "actor": "hacker-news-jobs-posts-comments-scraper",
+    "title": "Hacker News Posts, Who Is Hiring Jobs & Comments",
+    "text": "description and README rewritten from the source code, price set to $0.18 per 1,000 items ($0.25 on the Free plan)"
+   },
+   {
+    "actor": "iso-20022-xml-payment-validator",
+    "title": "ISO 20022 XML Payment & Statement Validator",
+    "text": "description and README rewritten from the source code, price set to $2.88 per 1,000 validations ($4.00 on the Free plan)"
+   },
+   {
+    "actor": "osv-kev-sbom-supply-chain-auditor",
+    "title": "SBOM & Dependency Security Auditor (OSV+KEV)",
+    "text": "description and README rewritten from the source code, price set to $2.88 per 1,000 audits ($4.00 on the Free plan)"
+   },
+   {
+    "actor": "remote-jobs-aggregator-remotive-arbeitnow",
+    "title": "Remote Jobs Aggregator (Remotive, Arbeitnow & Jobicy)",
+    "text": "description and README rewritten from the source code, price set to $0.40 per 1,000 jobs ($0.55 on the Free plan)"
+   },
+   {
+    "actor": "sec-edgar-insider-form4-8k-filings-tracker",
+    "title": "SEC EDGAR Form 4 Insider & 8-K Filings Tracker",
+    "text": "description and README rewritten from the source code, price set to $0.50 per 1,000 filings ($0.70 on the Free plan)"
+   },
+   {
+    "actor": "sec-edgar-xbrl-financials-ratios",
+    "title": "SEC EDGAR XBRL Company Financials & Ratios",
+    "text": "description and README rewritten from the source code, price set to $1.99 per 1,000 reports ($2.50 on the Free plan)"
+   },
+   {
+    "actor": "shopify-store-products-prices-scraper",
+    "title": "Shopify Store Products, Prices & Variants Scraper",
+    "text": "description and README rewritten from the source code, price set to $0.32 per 1,000 products ($0.45 on the Free plan)"
+   },
+   {
+    "actor": "website-email-phone-social-tech-extractor",
+    "title": "Website Email, Phone, Social & Tech Stack Finder",
+    "text": "description and README rewritten from the source code, price set to $0.58 per 1,000 sites ($0.80 on the Free plan)"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "version": "pricing",
+  "title": "One published price per actor",
+  "summary": "Each actor carries a single per-1,000 rate, disclosed next to the free-plan rate, with no start fee and no monthly fee. Price changes are always published here before they ship.",
+  "items": [
+   {
+    "actor": "ai-agent-x402-mcp-llms-txt-auditor",
+    "title": "AI Crawler, llms.txt & x402 Readiness Audit",
+    "text": "$3.60 per 1,000 audits, $5.00 on the Free plan, no start fee"
+   },
+   {
+    "actor": "ats-jobs-scraper-greenhouse-lever-ashby",
+    "title": "Greenhouse, Lever & Ashby ATS Jobs Scraper",
+    "text": "$0.65 per 1,000 jobs, $0.90 on the Free plan, no start fee"
+   },
+   {
+    "actor": "bulk-email-verifier-mx-spf-dmarc",
+    "title": "Bulk Email Verifier & Validator (MX, SPF, DMARC)",
+    "text": "$0.35 per 1,000 emails, $0.49 on the Free plan, no start fee"
+   },
+   {
+    "actor": "domain-dns-spf-dmarc-ssl-security-auditor",
+    "title": "Bulk Domain DNS, SPF, DMARC & Security Auditor",
+    "text": "$0.32 per 1,000 domains, $0.45 on the Free plan, no start fee"
+   },
+   {
+    "actor": "eu-vies-vat-iban-invoice-validator",
+    "title": "EU VIES VAT, IBAN & Invoice Compliance Check",
+    "text": "$2.16 per 1,000 verifications, $3.00 on the Free plan, no start fee"
+   },
+   {
+    "actor": "evm-token-honeypot-dex-liquidity-scanner",
+    "title": "EVM Token Honeypot, Tax & DEX Liquidity Scanner",
+    "text": "$0.36 per 1,000 tokens, $0.50 on the Free plan, no start fee"
+   },
+   {
+    "actor": "github-repo-contributors-leads-extractor",
+    "title": "GitHub Repo Contributors & Dev Leads Extractor",
+    "text": "$0.49 per 1,000 profiles, $0.60 on the Free plan, no start fee"
+   },
+   {
+    "actor": "hacker-news-jobs-posts-comments-scraper",
+    "title": "Hacker News Posts, Who Is Hiring Jobs & Comments",
+    "text": "$0.18 per 1,000 items, $0.25 on the Free plan, no start fee"
+   },
+   {
+    "actor": "iso-20022-xml-payment-validator",
+    "title": "ISO 20022 XML Payment & Statement Validator",
+    "text": "$2.88 per 1,000 validations, $4.00 on the Free plan, no start fee"
+   },
+   {
+    "actor": "osv-kev-sbom-supply-chain-auditor",
+    "title": "SBOM & Dependency Security Auditor (OSV+KEV)",
+    "text": "$2.88 per 1,000 audits, $4.00 on the Free plan, no start fee"
+   },
+   {
+    "actor": "remote-jobs-aggregator-remotive-arbeitnow",
+    "title": "Remote Jobs Aggregator (Remotive, Arbeitnow & Jobicy)",
+    "text": "$0.40 per 1,000 jobs, $0.55 on the Free plan, no start fee"
+   },
+   {
+    "actor": "sec-edgar-insider-form4-8k-filings-tracker",
+    "title": "SEC EDGAR Form 4 Insider & 8-K Filings Tracker",
+    "text": "$0.50 per 1,000 filings, $0.70 on the Free plan, no start fee"
+   },
+   {
+    "actor": "sec-edgar-xbrl-financials-ratios",
+    "title": "SEC EDGAR XBRL Company Financials & Ratios",
+    "text": "$1.99 per 1,000 reports, $2.50 on the Free plan, no start fee"
+   },
+   {
+    "actor": "shopify-store-products-prices-scraper",
+    "title": "Shopify Store Products, Prices & Variants Scraper",
+    "text": "$0.32 per 1,000 products, $0.45 on the Free plan, no start fee"
+   },
+   {
+    "actor": "website-email-phone-social-tech-extractor",
+    "title": "Website Email, Phone, Social & Tech Stack Finder",
+    "text": "$0.58 per 1,000 sites, $0.80 on the Free plan, no start fee"
+   }
+  ]
+ }
+]
