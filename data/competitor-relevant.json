@@ -1,0 +1,1317 @@
+{
+ "ats-jobs-scraper": {
+  "relevant_n": 19,
+  "pool_n": 18,
+  "median_per1k": 1.43,
+  "prices": [
+   0.4,
+   0.6,
+   1.0,
+   1.0,
+   1.05,
+   1.2,
+   1.2,
+   1.3
+  ],
+  "names": [
+   {
+    "u": "bujhmml",
+    "n": "ats-jobs-scraper",
+    "p": 0.4,
+    "ev": "Job",
+    "u30": 31
+   },
+   {
+    "u": "webdata_labs",
+    "n": "greenhouse-lever-ashby-jobs-scraper",
+    "p": 0.6,
+    "ev": "Job posting",
+    "u30": 86
+   },
+   {
+    "u": "wickfeed",
+    "n": "ats-job-aggregator",
+    "p": 1.0,
+    "ev": "Job fetched",
+    "u30": 41
+   },
+   {
+    "u": "cleanrowdata",
+    "n": "fresh-jobs-index",
+    "p": 1.0,
+    "ev": "Job result",
+    "u30": 88
+   },
+   {
+    "u": "viridian_layout_ea2",
+    "n": "company-career-site-jobs",
+    "p": 1.05,
+    "ev": "Job Returned",
+    "u30": 158
+   },
+   {
+    "u": "apimy",
+    "n": "ats-jobs-scraper",
+    "p": 1.2,
+    "ev": "Job",
+    "u30": 49
+   },
+   {
+    "u": "glitchbound",
+    "n": "workday-jobs-scraper",
+    "p": 1.2,
+    "ev": "Job posting",
+    "u30": 404
+   },
+   {
+    "u": "jobo.world",
+    "n": "ats-jobs-api",
+    "p": 1.3,
+    "ev": "Job",
+    "u30": 1309
+   },
+   {
+    "u": "pumpkinapi",
+    "n": "ats-jobs-scraper",
+    "p": 1.4,
+    "ev": "Job",
+    "u30": 222
+   },
+   {
+    "u": "bovi",
+    "n": "greenhouse-lever-ashby-job-scraper",
+    "p": 1.455,
+    "ev": "Job result",
+    "u30": 619
+   },
+   {
+    "u": "openclawai",
+    "n": "career-site-ats-jobs-scraper",
+    "p": 1.6,
+    "ev": "Job",
+    "u30": 189
+   },
+   {
+    "u": "scrapesage",
+    "n": "multi-ats-job-scraper",
+    "p": 1.66,
+    "ev": "Job Scraped",
+    "u30": 63
+   },
+   {
+    "u": "i-scraper",
+    "n": "ats-jobs-scraper",
+    "p": 1.9,
+    "ev": "result",
+    "u30": 48
+   },
+   {
+    "u": "yugenox",
+    "n": "ats-jobs-search",
+    "p": 2.0,
+    "ev": "Job",
+    "u30": 429
+   },
+   {
+    "u": "memo23",
+    "n": "career-site-ats-jobs-api",
+    "p": 2.5,
+    "ev": "job",
+    "u30": 360
+   },
+   {
+    "u": "jtpalms",
+    "n": "ats-jobs-index",
+    "p": 3.5,
+    "ev": "Job returned",
+    "u30": 247
+   },
+   {
+    "u": "factpipe",
+    "n": "ats-jobs-feed",
+    "p": 4.9,
+    "ev": "Job result",
+    "u30": 420
+   },
+   {
+    "u": "conserving_celerytop",
+    "n": "live-career-page-jobs-api",
+    "p": 36.0,
+    "ev": "Company profile",
+    "u30": 90
+   }
+  ]
+ },
+ "bulk-email-verifier": {
+  "relevant_n": 19,
+  "pool_n": 19,
+  "median_per1k": 0.7,
+  "prices": [
+   0.25,
+   0.25,
+   0.49,
+   0.57,
+   0.6,
+   0.6,
+   0.6,
+   0.65
+  ],
+  "names": [
+   {
+    "u": "sumitr_mardy",
+    "n": "email-verifier",
+    "p": 0.25,
+    "ev": "Email verified",
+    "u30": 171
+   },
+   {
+    "u": "lyfe_tools",
+    "n": "catchall-email-verifier",
+    "p": 0.25,
+    "ev": "Address verified",
+    "u30": 65
+   },
+   {
+    "u": "lergassy",
+    "n": "bulk-email-verifier",
+    "p": 0.49,
+    "ev": "E-mail checked",
+    "u30": 48
+   },
+   {
+    "u": "bulkleads",
+    "n": "bulk-email-verifier",
+    "p": 0.57,
+    "ev": "Email verified",
+    "u30": 92
+   },
+   {
+    "u": "michael.g",
+    "n": "email-verifier-validator",
+    "p": 0.6,
+    "ev": "result",
+    "u30": 2826
+   },
+   {
+    "u": "blessiticus",
+    "n": "email-verifier-pro",
+    "p": 0.6,
+    "ev": "result",
+    "u30": 962
+   },
+   {
+    "u": "thirdwatch",
+    "n": "email-verifier",
+    "p": 0.6,
+    "ev": "Result",
+    "u30": 122
+   },
+   {
+    "u": "bounceverify",
+    "n": "bounceverify-email-verifier",
+    "p": 0.65,
+    "ev": "Email verified",
+    "u30": 11460
+   },
+   {
+    "u": "automation-lab",
+    "n": "smtp-email-verifier",
+    "p": 0.65,
+    "ev": "Email verified",
+    "u30": 139
+   },
+   {
+    "u": "cold_email_master",
+    "n": "bulk-email-verifier-validator",
+    "p": 0.7,
+    "ev": "Email Verified",
+    "u30": 445
+   },
+   {
+    "u": "mu0i",
+    "n": "email-verifier",
+    "p": 0.8,
+    "ev": "Verified email (decisive result)",
+    "u30": 222
+   },
+   {
+    "u": "memo23",
+    "n": "email-verifier",
+    "p": 0.8,
+    "ev": "Email verified",
+    "u30": 192
+   },
+   {
+    "u": "pnda",
+    "n": "email-verifier",
+    "p": 0.855,
+    "ev": "Email verified",
+    "u30": 522
+   },
+   {
+    "u": "bovi",
+    "n": "email-verifier",
+    "p": 0.873,
+    "ev": "email-verification",
+    "u30": 52
+   },
+   {
+    "u": "xmiso_scrapers",
+    "n": "easy-bulk-email-validator---verify-emails-from-1-7-1000-rows",
+    "p": 1.0,
+    "ev": "result",
+    "u30": 1822
+   },
+   {
+    "u": "automation-lab",
+    "n": "email-enrichment",
+    "p": 1.95,
+    "ev": "Email verified",
+    "u30": 296
+   },
+   {
+    "u": "yasir-on-apify",
+    "n": "email-verifier-deliverability-checker",
+    "p": 2.5,
+    "ev": "Per Email Verification (Paid)",
+    "u30": 1399
+   },
+   {
+    "u": "leadproof",
+    "n": "bulk-email-verifier",
+    "p": 4.9,
+    "ev": "result",
+    "u30": 107
+   },
+   {
+    "u": "ryanclinton",
+    "n": "bulk-email-verifier",
+    "p": 5.0,
+    "ev": "Email verified",
+    "u30": 1166
+   }
+  ]
+ },
+ "domain-dns-auditor": {
+  "relevant_n": 15,
+  "pool_n": 6,
+  "median_per1k": 1.3,
+  "prices": [
+   0.375,
+   0.7,
+   1.0,
+   1.6,
+   5.0,
+   10.0
+  ],
+  "names": [
+   {
+    "u": "datascraperes",
+    "n": "bulk-domain-rating-checker",
+    "p": 0.375,
+    "ev": "Domain Rating result",
+    "u30": 546
+   },
+   {
+    "u": "pvalyou",
+    "n": "website-liveness-check",
+    "p": 0.7,
+    "ev": "Domain check",
+    "u30": 80
+   },
+   {
+    "u": "gazidev",
+    "n": "bulk-dns-lookup",
+    "p": 1.0,
+    "ev": "Domain checked",
+    "u30": 66
+   },
+   {
+    "u": "automation-lab",
+    "n": "domain-availability-checker",
+    "p": 1.6,
+    "ev": "Domain checked",
+    "u30": 334
+   },
+   {
+    "u": "zhorex",
+    "n": "domain-authority-checker",
+    "p": 5.0,
+    "ev": "Domain analyzed",
+    "u30": 92
+   },
+   {
+    "u": "onescales",
+    "n": "domain-availability-checker",
+    "p": 10.0,
+    "ev": "result",
+    "u30": 121
+   }
+  ]
+ },
+ "evm-token-scanner": {
+  "relevant_n": 13,
+  "pool_n": 4,
+  "median_per1k": 5.5,
+  "prices": [
+   0.45,
+   1.0,
+   10.0,
+   10.0
+  ],
+  "names": [
+   {
+    "u": "scrapersdelight",
+    "n": "pumpfun-token-scraper",
+    "p": 0.45,
+    "ev": "Token row",
+    "u30": 30
+   },
+   {
+    "u": "muhammetakkurtt",
+    "n": "dexscreener-scraper",
+    "p": 1.0,
+    "ev": "Token Data Scraped",
+    "u30": 687
+   },
+   {
+    "u": "crypto-scraper",
+    "n": "dexscreener-tokens-scraper",
+    "p": 10.0,
+    "ev": "Actor Start",
+    "u30": 763
+   },
+   {
+    "u": "cryptosignals",
+    "n": "crypto-signals",
+    "p": 10.0,
+    "ev": "Full Market Scan",
+    "u30": 143
+   }
+  ]
+ },
+ "eu-vies-validator": {
+  "relevant_n": 3,
+  "pool_n": 3,
+  "median_per1k": 4.0,
+  "prices": [
+   3.0,
+   4.0,
+   7.0
+  ],
+  "names": [
+   {
+    "u": "xmlvalid",
+    "n": "xml-einvoice-validator",
+    "p": 3.0,
+    "ev": "Document validated",
+    "u30": 3
+   },
+   {
+    "u": "neuton",
+    "n": "eu-vies-vat-validator",
+    "p": 4.0,
+    "ev": "result",
+    "u30": 3
+   },
+   {
+    "u": "kamerozkan",
+    "n": "france-einvoice-validator",
+    "p": 7.0,
+    "ev": "Invoice validated",
+    "u30": 12
+   }
+  ]
+ },
+ "github-contributors": {
+  "relevant_n": 16,
+  "pool_n": 12,
+  "median_per1k": 0.68,
+  "prices": [
+   0.1,
+   0.112,
+   0.12,
+   0.15,
+   0.5,
+   0.56,
+   0.8,
+   0.87
+  ],
+  "names": [
+   {
+    "u": "lexxer",
+    "n": "x-ads-repository-monitor",
+    "p": 0.1,
+    "ev": "Emitted ad or campaign change",
+    "u30": 66
+   },
+   {
+    "u": "khadinakbar",
+    "n": "github-deep-scraper",
+    "p": 0.112,
+    "ev": "Result returned",
+    "u30": 79
+   },
+   {
+    "u": "fetch_cat",
+    "n": "github-repositories-search-scraper",
+    "p": 0.12,
+    "ev": "Repository result",
+    "u30": 73
+   },
+   {
+    "u": "scrapeworks",
+    "n": "github-repo-search",
+    "p": 0.15,
+    "ev": "result",
+    "u30": 64
+   },
+   {
+    "u": "rupom888",
+    "n": "github-repository-scraper",
+    "p": 0.5,
+    "ev": "result",
+    "u30": 73
+   },
+   {
+    "u": "automation-lab",
+    "n": "github-scraper",
+    "p": 0.56,
+    "ev": "Repository or profile extracted",
+    "u30": 115
+   },
+   {
+    "u": "automation-lab",
+    "n": "github-trending-scraper",
+    "p": 0.8,
+    "ev": "Repo extracted",
+    "u30": 181
+   },
+   {
+    "u": "dami_studio",
+    "n": "github-scraper",
+    "p": 0.87,
+    "ev": "Item",
+    "u30": 152
+   },
+   {
+    "u": "cloud9_ai",
+    "n": "github-scraper",
+    "p": 2.0,
+    "ev": "result",
+    "u30": 38
+   },
+   {
+    "u": "scrapesage",
+    "n": "google-play-scraper",
+    "p": 2.75,
+    "ev": "App Scraped",
+    "u30": 39
+   },
+   {
+    "u": "moving_beacon-owner1",
+    "n": "github----repository-search-data-scraper",
+    "p": 10.0,
+    "ev": "result",
+    "u30": 70
+   },
+   {
+    "u": "benthepythondev",
+    "n": "github-repository-intelligence",
+    "p": 16.0,
+    "ev": "result",
+    "u30": 93
+   }
+  ]
+ },
+ "hacker-news-scraper": {
+  "relevant_n": 20,
+  "pool_n": 20,
+  "median_per1k": 1.34,
+  "prices": [
+   0.24,
+   0.279,
+   0.485,
+   0.485,
+   0.5,
+   0.5,
+   0.6,
+   0.9
+  ],
+  "names": [
+   {
+    "u": "thedoor",
+    "n": "facebook-comment-scraper",
+    "p": 0.24,
+    "ev": "result",
+    "u30": 1958
+   },
+   {
+    "u": "apidojo",
+    "n": "tiktok-comments-scraper",
+    "p": 0.279,
+    "ev": "comment",
+    "u30": 6122
+   },
+   {
+    "u": "apidojo",
+    "n": "youtube-comments-scraper",
+    "p": 0.485,
+    "ev": "Dataset Item",
+    "u30": 6522
+   },
+   {
+    "u": "apidojo",
+    "n": "instagram-comments-scraper-api",
+    "p": 0.485,
+    "ev": "Instagram Comment Item",
+    "u30": 4734
+   },
+   {
+    "u": "clockworks",
+    "n": "tiktok-comments-scraper",
+    "p": 0.5,
+    "ev": "comment",
+    "u30": 61945
+   },
+   {
+    "u": "scrapesmith",
+    "n": "instagram-comments-scraper",
+    "p": 0.5,
+    "ev": "result",
+    "u30": 4226
+   },
+   {
+    "u": "automation-lab",
+    "n": "reddit-scraper",
+    "p": 0.6,
+    "ev": "Post scraped",
+    "u30": 21376
+   },
+   {
+    "u": "streamers",
+    "n": "youtube-comments-scraper",
+    "p": 0.9,
+    "ev": "Comment",
+    "u30": 34976
+   },
+   {
+    "u": "thedoor",
+    "n": "facebook-group-post-scraper",
+    "p": 1.0,
+    "ev": "result",
+    "u30": 5765
+   },
+   {
+    "u": "parseforge",
+    "n": "reddit-posts-comments-scraper",
+    "p": 1.326,
+    "ev": "Result Item",
+    "u30": 1240
+   },
+   {
+    "u": "memo23",
+    "n": "facebook-public-group-posts-scraper",
+    "p": 1.35,
+    "ev": "result",
+    "u30": 3204
+   },
+   {
+    "u": "apify",
+    "n": "facebook-comments-scraper",
+    "p": 1.4,
+    "ev": "Comment",
+    "u30": 79053
+   },
+   {
+    "u": "harshmaur",
+    "n": "reddit-scraper",
+    "p": 1.5,
+    "ev": "Result Saved",
+    "u30": 26580
+   },
+   {
+    "u": "harvestapi",
+    "n": "linkedin-profile-comments",
+    "p": 1.5,
+    "ev": "comment",
+    "u30": 4240
+   },
+   {
+    "u": "harvestapi",
+    "n": "linkedin-post-comments",
+    "p": 1.5,
+    "ev": "Post comment result",
+    "u30": 13549
+   },
+   {
+    "u": "apify",
+    "n": "instagram-comment-scraper",
+    "p": 1.9,
+    "ev": "Comment",
+    "u30": 83667
+   },
+   {
+    "u": "clearpath",
+    "n": "reddit-post-comments-bulk-scraper",
+    "p": 2.99,
+    "ev": "Post",
+    "u30": 3464
+   },
+   {
+    "u": "swerve",
+    "n": "fb-group-scraper",
+    "p": 3.5,
+    "ev": "result",
+    "u30": 497
+   },
+   {
+    "u": "unseenuser",
+    "n": "IG-posts",
+    "p": 5.0,
+    "ev": "result",
+    "u30": 940
+   },
+   {
+    "u": "zhorex",
+    "n": "rednote-xiaohongshu-scraper",
+    "p": 42.0,
+    "ev": "Post scraped",
+    "u30": 4467
+   }
+  ]
+ },
+ "iso-20022-validator": {
+  "relevant_n": 0,
+  "pool_n": 0,
+  "median_per1k": null,
+  "prices": [],
+  "names": []
+ },
+ "osv-sbom-auditor": {
+  "relevant_n": 7,
+  "pool_n": 7,
+  "median_per1k": 6.0,
+  "prices": [
+   1.0,
+   1.125,
+   3.0,
+   6.0,
+   6.4,
+   8.0,
+   9.0
+  ],
+  "names": [
+   {
+    "u": "aether_studio",
+    "n": "bts-supply-chain-pressure-monitor",
+    "p": 1.0,
+    "ev": "result",
+    "u30": 3
+   },
+   {
+    "u": "grimbles",
+    "n": "oss-supply-chain-security-sbom-intel",
+    "p": 1.125,
+    "ev": "Open-Source Package Supply-Chain Audit Completed",
+    "u30": 2
+   },
+   {
+    "u": "automation_studio",
+    "n": "github-org-security-auditor",
+    "p": 3.0,
+    "ev": "Verified SEC Filing & Transaction Alert",
+    "u30": 1
+   },
+   {
+    "u": "unrivaled_fortress",
+    "n": "npm-pypi-supply-chain-vuln-scanner",
+    "p": 6.0,
+    "ev": "result",
+    "u30": 2
+   },
+   {
+    "u": "george.the.developer",
+    "n": "shipping-disruption-tracker",
+    "p": 6.4,
+    "ev": "Region Report",
+    "u30": 28
+   },
+   {
+    "u": "durative_hairstreak",
+    "n": "oss-dependency-risk-auditor",
+    "p": 8.0,
+    "ev": "Package Audited",
+    "u30": 2
+   },
+   {
+    "u": "lu-tools",
+    "n": "oss-dependency-due-diligence-mcp",
+    "p": 9.0,
+    "ev": "Open-Source Package Audited",
+    "u30": 2
+   }
+  ]
+ },
+ "remote-jobs": {
+  "relevant_n": 18,
+  "pool_n": 13,
+  "median_per1k": 2.0,
+  "prices": [
+   0.08,
+   0.5,
+   1.0,
+   1.225,
+   1.5,
+   1.6,
+   2.0,
+   2.0
+  ],
+  "names": [
+   {
+    "u": "tsutseisoftware",
+    "n": "polish-jobs-aggregator",
+    "p": 0.08,
+    "ev": "Job (aggregation)",
+    "u30": 34
+   },
+   {
+    "u": "nivlekk",
+    "n": "remote-jobs-aggregator",
+    "p": 0.5,
+    "ev": "result",
+    "u30": 32
+   },
+   {
+    "u": "inlifeprojects",
+    "n": "himalayas-jobs-scraper",
+    "p": 1.0,
+    "ev": "result",
+    "u30": 1304
+   },
+   {
+    "u": "glasswing",
+    "n": "remote-jobs-scraper",
+    "p": 1.225,
+    "ev": "Result",
+    "u30": 61
+   },
+   {
+    "u": "aspen-technology-labs-inc",
+    "n": "remote-jobs-api",
+    "p": 1.5,
+    "ev": "Job record",
+    "u30": 136
+   },
+   {
+    "u": "get_anything",
+    "n": "remote-jobs-aggregator",
+    "p": 1.6,
+    "ev": "Remote job record",
+    "u30": 88
+   },
+   {
+    "u": "charliemorrisondev",
+    "n": "remote-jobs-aggregator",
+    "p": 2.0,
+    "ev": "job",
+    "u30": 164
+   },
+   {
+    "u": "gio21",
+    "n": "arbeitnow-jobs-scraper",
+    "p": 2.0,
+    "ev": "Job scraped",
+    "u30": 156
+   },
+   {
+    "u": "flash_scraper",
+    "n": "remote-job-aggregator",
+    "p": 2.1,
+    "ev": "Job",
+    "u30": 155
+   },
+   {
+    "u": "openclawai",
+    "n": "job-board-scraper",
+    "p": 3.0,
+    "ev": "Job",
+    "u30": 8269
+   },
+   {
+    "u": "iettiu",
+    "n": "remote-jobs-scraper",
+    "p": 3.0,
+    "ev": "Job scraped",
+    "u30": 197
+   },
+   {
+    "u": "benthepythondev",
+    "n": "remote-jobs-aggregator",
+    "p": 3.6,
+    "ev": "result",
+    "u30": 1277
+   },
+   {
+    "u": "hirebase",
+    "n": "remote-jobs",
+    "p": 5.0,
+    "ev": "result",
+    "u30": 666
+   }
+  ]
+ },
+ "sec-form4": {
+  "relevant_n": 17,
+  "pool_n": 7,
+  "median_per1k": 2.0,
+  "prices": [
+   0.1,
+   0.4,
+   1.6,
+   2.0,
+   2.0,
+   2.8,
+   80.0
+  ],
+  "names": [
+   {
+    "u": "johnvc",
+    "n": "earnings-call-transcript-api",
+    "p": 0.1,
+    "ev": "Record returned",
+    "u30": 52
+   },
+   {
+    "u": "constructive_calm",
+    "n": "sec-edgar-scraper",
+    "p": 0.4,
+    "ev": "Filing fetched",
+    "u30": 98
+   },
+   {
+    "u": "pink_comic",
+    "n": "sec-form-d-startup-funding-leads",
+    "p": 1.6,
+    "ev": "Form D filing record",
+    "u30": 40
+   },
+   {
+    "u": "logiover",
+    "n": "sec-edgar-form-d-scraper",
+    "p": 2.0,
+    "ev": "result",
+    "u30": 64
+   },
+   {
+    "u": "ryanclinton",
+    "n": "sec-insider-trading",
+    "p": 2.0,
+    "ev": "Trade fetched",
+    "u30": 67
+   },
+   {
+    "u": "lergassy",
+    "n": "us-business-filings",
+    "p": 2.8,
+    "ev": "Lead",
+    "u30": 133
+   },
+   {
+    "u": "nexgendata",
+    "n": "startup-funding-tracker",
+    "p": 80.0,
+    "ev": "Funding round record",
+    "u30": 219
+   }
+  ]
+ },
+ "sec-xbrl": {
+  "relevant_n": 19,
+  "pool_n": 7,
+  "median_per1k": 2.0,
+  "prices": [
+   0.4,
+   0.66,
+   1.8,
+   2.0,
+   3.5,
+   4.8,
+   80.0
+  ],
+  "names": [
+   {
+    "u": "constructive_calm",
+    "n": "sec-edgar-scraper",
+    "p": 0.4,
+    "ev": "Filing fetched",
+    "u30": 98
+   },
+   {
+    "u": "getascraper",
+    "n": "proff-scandinavia-scraper",
+    "p": 0.66,
+    "ev": "Company record",
+    "u30": 36
+   },
+   {
+    "u": "automation-lab",
+    "n": "company-funding-tracker",
+    "p": 1.8,
+    "ev": "Filing Scraped",
+    "u30": 113
+   },
+   {
+    "u": "logiover",
+    "n": "sec-edgar-form-d-scraper",
+    "p": 2.0,
+    "ev": "result",
+    "u30": 64
+   },
+   {
+    "u": "foxlabs",
+    "n": "craft-intelligence",
+    "p": 3.5,
+    "ev": "result",
+    "u30": 39
+   },
+   {
+    "u": "jungle_synthesizer",
+    "n": "italy-registroimprese-bilanci-scraper",
+    "p": 4.8,
+    "ev": "Record scraped",
+    "u30": 120
+   },
+   {
+    "u": "nexgendata",
+    "n": "startup-funding-tracker",
+    "p": 80.0,
+    "ev": "Funding round record",
+    "u30": 219
+   }
+  ]
+ },
+ "shopify-products": {
+  "relevant_n": 19,
+  "pool_n": 17,
+  "median_per1k": 1.8,
+  "prices": [
+   0.65,
+   0.7,
+   0.8,
+   0.84,
+   1.2,
+   1.5,
+   1.584,
+   1.79
+  ],
+  "names": [
+   {
+    "u": "trovevault",
+    "n": "shopify-products-scraper",
+    "p": 0.65,
+    "ev": "Product",
+    "u30": 1087
+   },
+   {
+    "u": "autofacts",
+    "n": "shopify",
+    "p": 0.7,
+    "ev": "Product",
+    "u30": 2736
+   },
+   {
+    "u": "memo23",
+    "n": "walmart-scraper",
+    "p": 0.8,
+    "ev": "Product",
+    "u30": 328
+   },
+   {
+    "u": "automation-lab",
+    "n": "target-scraper",
+    "p": 0.84,
+    "ev": "Product scraped",
+    "u30": 342
+   },
+   {
+    "u": "thirdwatch",
+    "n": "shopify-store-scraper",
+    "p": 1.2,
+    "ev": "result",
+    "u30": 66
+   },
+   {
+    "u": "santamaria-automations",
+    "n": "amazon-search-scraper",
+    "p": 1.5,
+    "ev": "result",
+    "u30": 2847
+   },
+   {
+    "u": "automation-lab",
+    "n": "pinduoduo-products-scraper",
+    "p": 1.584,
+    "ev": "Product",
+    "u30": 45
+   },
+   {
+    "u": "clearpath",
+    "n": "shop-by-shopify-product-scraper",
+    "p": 1.79,
+    "ev": "Product",
+    "u30": 220
+   },
+   {
+    "u": "automation-lab",
+    "n": "shopify-scraper",
+    "p": 1.8,
+    "ev": "Product extracted",
+    "u30": 119
+   },
+   {
+    "u": "zen-studio",
+    "n": "aliexpress-scraper",
+    "p": 1.99,
+    "ev": "Product",
+    "u30": 1747
+   },
+   {
+    "u": "yck69",
+    "n": "shopify-store-scraper",
+    "p": 2.0,
+    "ev": "Product extracted",
+    "u30": 65
+   },
+   {
+    "u": "automation-lab",
+    "n": "ebay-scraper",
+    "p": 2.4,
+    "ev": "Product scraped",
+    "u30": 1736
+   },
+   {
+    "u": "silentflow",
+    "n": "naver-scraper",
+    "p": 2.55,
+    "ev": "Product",
+    "u30": 40
+   },
+   {
+    "u": "scrapesage",
+    "n": "flipkart-scraper",
+    "p": 3.0,
+    "ev": "Product",
+    "u30": 256
+   },
+   {
+    "u": "memo23",
+    "n": "mercadolibre-scraper",
+    "p": 3.4,
+    "ev": "Product result",
+    "u30": 547
+   },
+   {
+    "u": "kestrel",
+    "n": "google-hotels-prices",
+    "p": 4.0,
+    "ev": "Hotel price row",
+    "u30": 502
+   },
+   {
+    "u": "zen-studio",
+    "n": "taobao-seller-products-scraper",
+    "p": 4.29,
+    "ev": "Seller product",
+    "u30": 359
+   }
+  ]
+ },
+ "website-contact-extractor": {
+  "relevant_n": 20,
+  "pool_n": 15,
+  "median_per1k": 3.5,
+  "prices": [
+   1.0,
+   1.2,
+   1.6,
+   1.6,
+   2.0,
+   2.4,
+   2.8,
+   3.5
+  ],
+  "names": [
+   {
+    "u": "scrapersdelight",
+    "n": "website-contact-scraper",
+    "p": 1.0,
+    "ev": "Per website with contacts found",
+    "u30": 37
+   },
+   {
+    "u": "kamerozkan",
+    "n": "contact-details-scraper",
+    "p": 1.2,
+    "ev": "Website",
+    "u30": 38
+   },
+   {
+    "u": "tidytools",
+    "n": "website-contact-extractor",
+    "p": 1.6,
+    "ev": "Processed website",
+    "u30": 123
+   },
+   {
+    "u": "rp_openpro.ai",
+    "n": "contact-details-scraper",
+    "p": 1.6,
+    "ev": "Enriched Lead",
+    "u30": 359
+   },
+   {
+    "u": "thenetaji",
+    "n": "website-email-scraper",
+    "p": 2.0,
+    "ev": "result",
+    "u30": 2239
+   },
+   {
+    "u": "insight.solutions",
+    "n": "website-contact-extractor",
+    "p": 2.4,
+    "ev": "Domain with contacts found",
+    "u30": 39
+   },
+   {
+    "u": "datagleaner",
+    "n": "website-contact-details-scraper",
+    "p": 2.8,
+    "ev": "Website with an email",
+    "u30": 333
+   },
+   {
+    "u": "aitorsm",
+    "n": "email-extractor",
+    "p": 3.5,
+    "ev": "Website contacts",
+    "u30": 342
+   },
+   {
+    "u": "logiover",
+    "n": "website-contact-scraper",
+    "p": 3.5,
+    "ev": "result",
+    "u30": 1153
+   },
+   {
+    "u": "delicious_zebu",
+    "n": "contact-info-scraper-pay-per-result",
+    "p": 8.0,
+    "ev": "result",
+    "u30": 1231
+   },
+   {
+    "u": "logical_scrapers",
+    "n": "extract-email-from-any-website",
+    "p": 8.99,
+    "ev": "result",
+    "u30": 2536
+   },
+   {
+    "u": "peterasorensen",
+    "n": "snacci",
+    "p": 9.0,
+    "ev": "email",
+    "u30": 5423
+   },
+   {
+    "u": "jurassic_jove",
+    "n": "website-email-extractor",
+    "p": 12.0,
+    "ev": "Website with emails found",
+    "u30": 891
+   },
+   {
+    "u": "lergassy",
+    "n": "website-email-extractor",
+    "p": 17.5,
+    "ev": "Website with contacts",
+    "u30": 45
+   },
+   {
+    "u": "caprolok",
+    "n": "website-email-phone-finder",
+    "p": 20.0,
+    "ev": "result",
+    "u30": 2470
+   }
+  ]
+ },
+ "ai-agent-auditor": {
+  "relevant_n": 12,
+  "pool_n": 7,
+  "median_per1k": 50.0,
+  "prices": [
+   10.0,
+   20.0,
+   20.0,
+   50.0,
+   50.0,
+   50.0,
+   60.0
+  ],
+  "names": [
+   {
+    "u": "makework36",
+    "n": "airbnb-mcp-server",
+    "p": 10.0,
+    "ev": "tool-call",
+    "u30": 119
+   },
+   {
+    "u": "nexgendata",
+    "n": "yahoo-finance-mcp-server",
+    "p": 20.0,
+    "ev": "Tool call",
+    "u30": 45
+   },
+   {
+    "u": "nexgendata",
+    "n": "academic-research-mcp-server",
+    "p": 20.0,
+    "ev": "Tool call",
+    "u30": 64
+   },
+   {
+    "u": "makework36",
+    "n": "skyscanner-mcp-server",
+    "p": 50.0,
+    "ev": "Tool call",
+    "u30": 100
+   },
+   {
+    "u": "nexgendata",
+    "n": "travel-mcp-server",
+    "p": 50.0,
+    "ev": "Tool call",
+    "u30": 80
+   },
+   {
+    "u": "nexgendata",
+    "n": "real-estate-mcp-server",
+    "p": 50.0,
+    "ev": "Tool call",
+    "u30": 66
+   },
+   {
+    "u": "emttn",
+    "n": "frameskim",
+    "p": 60.0,
+    "ev": "Video processed",
+    "u30": 84
+   }
+  ]
+ }
+}
