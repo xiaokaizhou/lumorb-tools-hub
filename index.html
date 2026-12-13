@@ -175,7 +175,12 @@ a { color: var(--accent); }
   font-size: clamp(16px, 2vw, 19px); color: var(--text-muted);
   max-width: 62ch; margin-bottom: 30px;
 }
-.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 46px; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 18px; }
+.hero-note {
+  font-size: 14px; color: var(--text-dim); max-width: 62ch; margin-bottom: 46px;
+}
+.hero-note a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.hero-note a:hover { color: var(--accent-strong); }
 
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
@@ -915,7 +920,7 @@ code {
           "name": "What does “$0 start fee” actually mean?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Triggering a run does not cost anything on its own. These actors run on the Apify GOLD tier plan, so the platform does not add a per-run or per-compute start surcharge on top of the per-event price. The only amount that ever leaves your account is the sum of the events your runs produced."
+            "text": "Triggering a run does not cost anything on its own. These actors run on the Apify GOLD tier plan, so the platform does not add a per-run or per-compute start surcharge on top of the per-event price. The only amount our actors charge is the sum of the events your runs produced; Apify's own platform usage fees for the compute and proxies a run consumes are billed separately by Apify."
           }
         },
         {
@@ -991,6 +996,11 @@ code {
         <a class="btn btn-primary" href="#tools">Browse tools <span aria-hidden="true">&darr;</span></a>
         <a class="btn btn-secondary" href="#changelog">Changelog <span class="arrow" aria-hidden="true">&#8599;</span></a>
       </div>
+      <p class="hero-note">
+        Independent write-up on DEV Community:
+        <a href="https://dev.to/xiaokaizhou/15-pay-per-event-scraping-apis-priced-against-the-apify-store-median-including-where-were-not-2l9l" target="_blank" rel="noopener noreferrer">How our per-1K rates compare with the Apify Store median</a>
+        &mdash; including the two comparisons that do not land in our favour.
+      </p>
       <dl class="stats">
         <div class="stat">
           <dd class="stat-value">15</dd>
@@ -1358,7 +1368,7 @@ code {
       </details>
       <details class="faq-item" id="faq-2">
         <summary><span class="faq-q">What does “$0 start fee” actually mean?</span></summary>
-        <div class="faq-a"><p>Triggering a run does not cost anything on its own. These actors run on the Apify GOLD tier plan, so the platform does not add a per-run or per-compute start surcharge on top of the per-event price. The only amount that ever leaves your account is the sum of the events your runs produced.</p></div>
+        <div class="faq-a"><p>Triggering a run does not cost anything on its own. These actors run on the Apify GOLD tier plan, so the platform does not add a per-run or per-compute start surcharge on top of the per-event price. The only amount our actors charge is the sum of the events your runs produced; Apify&#x27;s own platform usage fees for the compute and proxies a run consumes are billed separately by Apify.</p></div>
       </details>
       <details class="faq-item" id="faq-3">
         <summary><span class="faq-q">Can I buy a one-off batch instead of a subscription?</span></summary>
@@ -1521,6 +1531,7 @@ code {
       <div class="footer-links">
         <a href="https://apify.com/mr.xiao" target="_blank" rel="noopener noreferrer">Apify Store &mdash; Kaizhou Xiao</a>
         <a href="https://apify.com/mr.xiao" target="_blank" rel="noopener noreferrer">All actors by this developer</a>
+        <a href="https://dev.to/xiaokaizhou/15-pay-per-event-scraping-apis-priced-against-the-apify-store-median-including-where-were-not-2l9l" target="_blank" rel="noopener noreferrer">Pricing vs. the Store median (DEV Community)</a>
         <a href="#subscribe">Email updates</a>
       </div>
     </div>
